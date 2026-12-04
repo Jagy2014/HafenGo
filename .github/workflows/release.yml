@@ -20,6 +20,8 @@ concurrency:
 
 jobs:
   verify:
+    permissions:
+      contents: write # GitHub only exposes draft releases to principals with push access.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
