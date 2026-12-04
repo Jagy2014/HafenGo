@@ -265,25 +265,49 @@ public final class Launcher {
             try {
                 taskbarIcon();
                 UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
-                Properties config = new Properties();
-                try (InputStream input = Launcher.class.getResourceAsStream("/launcher.properties")) { if (input != null) config.load(input); }
-                String repository = System.getProperty("hearthborn.repository", config.getProperty("repository", ""));
-                for (String arg : args) {
-                    if (arg.startsWith("--repository=")) repository = arg.substring("--repository=".length());
-                    else throw new IllegalArgumentException("Unknown launcher argument: " + arg);
-                }
-                Path home = Path.of(System.getProperty("hearthborn.home", Updater.defaultHome().toString()));
-                if(repository.isBlank()){
-                    Properties saved=new Properties();Path setup=home.resolve("launcher.properties");
-                    if(Files.isRegularFile(setup))try(Reader reader=Files.newBufferedReader(setup)){saved.load(reader);}
-                    repository=saved.getProperty("repository", "");
-                    if(repository.isBlank()) repository=Updater.PUBLIC;
-                }
-                String local = System.getProperty("hearthborn.local-repository", "");
-                new Launcher(local.isBlank() ? new Updater(repository, home) : Updater.local(local, home), home);
+                Startup startup = startup(args);
+                new Launcher(startup.updater(), startup.home());
             } catch (Exception error) {
                 JOptionPane.showMessageDialog(null, error.getMessage(), "HafenGo Launcher", JOptionPane.ERROR_MESSAGE); System.exit(1);
             }
         });
+    }
+
+    record Startup(Updater updater, Path home) {}
+
+    static Startup startup(String[] args) throws IOException {
+        Properties config = new Properties();
+        try (InputStream input = Launcher.class.getResourceAsStream("/launcher.properties")) { if (input != null) config.load(input); }
+        String repository = System.getProperty("hearthborn.repository", config.getProperty("repository", ""));
+        for (String arg : args) {
+            if (arg.startsWith("--repository=")) repository = arg.substring("--repository=".length());
+            else if (arg.startsWith("--import-data=")) System.setProperty("hafengo.import.data",
+                Path.of(arg.substring("--import-data=".length())).toAbsolutePath().normalize().toString());
+            else throw new IllegalArgumentException("Unknown launcher argument: " + arg);
+        }
+        Path nearby = nearbyDirectData();
+        if (nearby != null) System.setProperty("hafengo.import.nearby", nearby.toString());
+        Path home = Path.of(System.getProperty("hearthborn.home", Updater.defaultHome().toString()));
+        if(repository.isBlank()){
+            Properties saved=new Properties();Path setup=home.resolve("launcher.properties");
+            if(Files.isRegularFile(setup))try(Reader reader=Files.newBufferedReader(setup)){saved.load(reader);}
+            repository=saved.getProperty("repository", "");
+            if(repository.isBlank()) repository=Updater.PUBLIC;
+        }
+        String local = System.getProperty("hearthborn.local-repository", "");
+        return new Startup(local.isBlank() ? new Updater(repository, home) : Updater.local(local, home), home);
+    }
+
+    private static Path nearbyDirectData() {
+        String packaged = System.getProperty("jpackage.app-path");
+        if (packaged == null || packaged.isBlank()) return null;
+        Path parent = Path.of(packaged).toAbsolutePath().getParent();
+        for (int level = 0; level < 4 && parent != null; level++, parent = parent.getParent()) {
+            for (String folder : new String[]{"bin/HafenGo-data", "HafenGo-data", "bin/data"}) {
+                Path candidate = parent.resolve(folder);
+                if (Files.isDirectory(candidate)) return candidate;
+            }
+        }
+        return null;
     }
 }

@@ -61,6 +61,12 @@ jobs:
           name: launcher-${{ matrix.name }}
           path: launcher-out/hearthborn-launcher-${{ matrix.name }}.zip
           if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: matrix.name == 'linux-x86_64'
+        with:
+          name: launcher-update-jar
+          path: launcher-out/hearthborn-launcher.jar
+          if-no-files-found: error
   release:
     needs: launchers
     permissions:
@@ -81,7 +87,9 @@ jobs:
           gh release view "$RELEASE_TAG" --json isDraft --jq '.isDraft' | grep -Fx true
           gh release download "$RELEASE_TAG" --dir client --pattern hearthborn-client.zip --pattern hearthborn-release.properties
           python tools/verify_client_release.py client "$RELEASE_TAG"
-          gh release upload "$RELEASE_TAG" launchers/hearthborn-launcher-*.zip --clobber
+          python tools/package_launcher_update.py launchers/hearthborn-launcher.jar "$RELEASE_TAG"
+          gh release upload "$RELEASE_TAG" launchers/hearthborn-launcher-*.zip \
+            launchers/hearthborn-launcher.jar launchers/hearthborn-launcher-update.properties --clobber
           if [ "$PUBLISH" = "true" ]; then
               gh release edit "$RELEASE_TAG" --draft=false --latest
           fi

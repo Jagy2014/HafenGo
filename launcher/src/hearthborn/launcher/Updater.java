@@ -91,12 +91,16 @@ public final class Updater {
         public void close() throws IOException { try { lock.release(); } finally { channel.close(); } }
     }
     private HttpURLConnection connection(URI address) throws IOException {
+        return connection(address, 15000, 30000);
+    }
+
+    private HttpURLConnection connection(URI address, int connectTimeout, int readTimeout) throws IOException {
         URI next = address;
         for (int redirects = 0; redirects <= 6; redirects++) {
             if (!"https".equals(next.getScheme()) && !(testTransport && "http".equals(next.getScheme()) && "127.0.0.1".equals(next.getHost())))
                 throw new IOException("Downloads require HTTPS");
             HttpURLConnection connection = (HttpURLConnection) next.toURL().openConnection();
-            connection.setConnectTimeout(15000); connection.setReadTimeout(30000);
+            connection.setConnectTimeout(connectTimeout); connection.setReadTimeout(readTimeout);
             connection.setInstanceFollowRedirects(false);
             connection.setRequestProperty("User-Agent", "Hearthborn-Launcher/1");
             connection.setRequestProperty("Cache-Control", "no-cache");
@@ -110,12 +114,8 @@ public final class Updater {
         throw new IOException("Too many download redirects");
     }
     public Release latest() throws IOException {
-        HttpURLConnection connection = connection(repository.resolve("releases/latest/download/hearthborn-release.properties"));
-        try (InputStream input = connection.getInputStream()) {
-            byte[] bytes = input.readNBytes(65537);
-            if (bytes.length > 65536) throw new IOException("Release manifest too large");
-            Properties properties = new Properties();
-            properties.load(new StringReader(new String(bytes, StandardCharsets.UTF_8)));
+        try {
+            Properties properties = manifest("hearthborn-release.properties", 15000, 30000);
             Release release = parse(properties);
             launcherLatest = launcherVersion(properties.getProperty("launcher.latest"));
             return release;
@@ -124,7 +124,17 @@ public final class Updater {
                     ? NEEDS_NEWER + ". Download it from " + launcherPage() : "Invalid release manifest";
             throw new IOException(message, error);
         }
-        finally { connection.disconnect(); }
+    }
+
+    Properties manifest(String asset, int connectTimeout, int readTimeout) throws IOException {
+        HttpURLConnection connection = connection(repository.resolve("releases/latest/download/" + asset), connectTimeout, readTimeout);
+        try (InputStream input = connection.getInputStream()) {
+            byte[] bytes = input.readNBytes(65537);
+            if (bytes.length > 65536) throw new IOException("Release manifest too large");
+            Properties properties = new Properties();
+            properties.load(new StringReader(new String(bytes, StandardCharsets.UTF_8)));
+            return properties;
+        } finally { connection.disconnect(); }
     }
     static final String NEEDS_NEWER = "This release needs a newer launcher";
     /** The newest launcher version the last manifest named ({@code launcher.latest}, optional), or null. */
@@ -287,17 +297,22 @@ public final class Updater {
         return state;
     }
     private void download(Release release, Path destination, BiConsumer<Long, Long> progress) throws IOException {
-        URI url = repository.resolve("releases/download/" + release.tag + "/" + release.asset);
+        downloadAsset(release.tag, release.asset, release.size, release.sha256, destination, progress);
+    }
+
+    void downloadAsset(String tag, String asset, long expectedSize, String sha256,
+                       Path destination, BiConsumer<Long, Long> progress) throws IOException {
+        URI url = repository.resolve("releases/download/" + tag + "/" + asset);
         HttpURLConnection connection = connection(url);
         try (InputStream input = connection.getInputStream(); OutputStream output = Files.newOutputStream(destination)) {
             MessageDigest digest = digest(); byte[] block = new byte[65536]; long count = 0; int size;
             while ((size = input.read(block)) >= 0) {
                 count += size;
-                if (count > release.size) throw new IOException("Release archive is larger than declared");
-                output.write(block, 0, size); digest.update(block, 0, size); progress.accept(count, release.size);
+                if (count > expectedSize) throw new IOException("Release archive is larger than declared");
+                output.write(block, 0, size); digest.update(block, 0, size); progress.accept(count, expectedSize);
             }
-            if (count != release.size) throw new IOException("Release archive download is incomplete");
-            if (!HexFormat.of().formatHex(digest.digest()).equals(release.sha256)) throw new IOException("Release archive SHA-256 mismatch");
+            if (count != expectedSize) throw new IOException("Release archive download is incomplete");
+            if (!HexFormat.of().formatHex(digest.digest()).equals(sha256)) throw new IOException("Release archive SHA-256 mismatch");
         } finally { connection.disconnect(); }
     }
     static MessageDigest digest() {
@@ -357,6 +372,10 @@ public final class Updater {
         List<String> command = new ArrayList<>(List.of(java.toString(), "-Xms512m", "-Xmx2048m", "--enable-native-access=ALL-UNNAMED",
                 "-Dsun.java2d.uiScale.enabled=false", "-Dhaven.prefspec=hearthborn-client",
                 "-XX:ErrorFile=" + home.resolve("game/logs/jvm-crash-%p.log")));
+        for (String key : List.of("hafengo.import.data", "hafengo.import.nearby")) {
+            String value = System.getProperty(key);
+            if (value != null && !value.isBlank()) command.add("-D" + key + "=" + value);
+        }
         if (System.getProperty("os.name").toLowerCase(Locale.ROOT).contains("mac")) {
             command.add("-Dhaven.toolkit=cgl");
             command.addAll(appleSiliconFlags());

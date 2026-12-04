@@ -48,7 +48,7 @@ def build(repository, jdk, output, native=False):
         shutil.copy2(ROOT / 'assets/icons/app/hearthborn.png', classes / 'icon.png')
         (classes / 'launcher.properties').write_text(f'repository={repository}\nversion={launcher}\n', encoding='utf-8')
         jar = output / 'hearthborn-launcher.jar'
-        subprocess.run([str(jdk / 'bin' / ('jar' + exe)), '--create', '--file', str(jar), '--main-class', 'hearthborn.launcher.Launcher', '-C', str(classes), '.'], check=True)
+        subprocess.run([str(jdk / 'bin' / ('jar' + exe)), '--create', '--file', str(jar), '--main-class', 'hearthborn.launcher.LauncherBootstrap', '-C', str(classes), '.'], check=True)
         if native:
             shutil.copy2(jar, app_input)
             name = 'HafenGo'
@@ -60,7 +60,7 @@ def build(repository, jdk, output, native=False):
                 icon = ROOT / 'assets/icons/app/hearthborn.png'
             subprocess.run([str(jdk / 'bin' / ('jpackage' + exe)), '--type', 'app-image', '--name', name,
                             '--app-version', launcher, '--vendor', 'HafenGo', '--icon', str(icon), '--input', str(app_input),
-                            '--java-options', '--enable-native-access=ALL-UNNAMED', '--main-jar', jar.name, '--main-class', 'hearthborn.launcher.Launcher', '--dest', str(output),
+                            '--java-options', '--enable-native-access=ALL-UNNAMED', '--main-jar', jar.name, '--main-class', 'hearthborn.launcher.LauncherBootstrap', '--dest', str(output),
                             '--add-modules', 'ALL-MODULE-PATH', '--jlink-options', '--strip-debug --no-header-files --no-man-pages'], check=True)
             # The bundled java executable is needed to start the downloaded game.
             candidates = list(image.rglob('bin/java.exe' if os.name == 'nt' else 'bin/java'))
