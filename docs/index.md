@@ -35,6 +35,7 @@ Explore each feature in its own illustrated guide.
 - [**Automatic Timers**](features/timers.md) - Production, cheese, siege, claim, and manual timers.
 - [**Storage & Production Visibility**](features/storage.md) - Cupboard contents, stockpile identification, and object labels.
 - [**Automation & Xtensions**](features/scripts.md) - Helpers for fuel, workstations, crops, animals, and other repetitive tasks.
+- [**Scout**](features/scout.md) - boat and foot exploration, sampling, and routes.
 
 ### 🗺️ Navigation & exploration
 

@@ -16,6 +16,8 @@ Fields cover up to 256 tiles and are saved per account, character, and world.
 
 ## Harvest and sow
 
+With crop growth stages enabled, ripe plants show their stage above the crop. Hold **Space** to reveal stages for plants that are still growing.
+
 ![Field card showing recorded harvest quality](../images/field.png)
 
 | Action | What it does |
@@ -55,3 +57,10 @@ The assistant sows with suitable stock from your inventory first, then from cupb
 After harvesting in **Harvest only** or sowing in **Process**, the assistant stores compatible leftover seeds in barrels in the same area. It puts one packet into an empty barrel first. For a barrel with seeds, it adds packets of the same crop if the quality matches to two decimal places.
 
 Plant leeks using mature leeks. Wheat takes five seeds per tile, or 320 seeds for an 8×8 field.
+
+## If processing stops
+
+- After you mark the boundary, the client waits up to 15 seconds for map and plant data. Once the boundary is saved, you can choose the crop manually.
+- Keep the seed and harvest areas within 40 tiles of the field. If storage is full or the path is blocked, clear space or unblock the path and click **Continue**. The assistant checks the plants against its saved progress when it resumes.
+- Enable **Ask about seed quality** to confirm sowing when your planting stock is below the Quality Journal record. This setting applies to all fields.
+- Plant garlic from whole bulbs. For pipeweed, seeds are kept for sowing and fresh leaves go to the harvest stockpiles.
