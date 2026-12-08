@@ -104,7 +104,9 @@ It does not obtain additional fish from the world or storage. **Escape** stops s
 
 ## Animals and trellis crops
 
-### Saved crop fields
+### Saved crop fields { #saved-fields }
+
+For setup and queue controls, see the [Crop fields guide](fields.md).
 
 Find the harvest basket and curved sickle on a blue background in
 **Xtensions → Farming → Process field**. The **+** button immediately
@@ -136,6 +138,10 @@ An unfinished cycle keeps its progress and Harvest only mode; a completed field
 starts a fresh Process cycle on the next launch.
 
 To work several fields in order, open **All fields → Field queue**.
+Added fields move to a separate list below the available fields. **Remove** sends a
+field back to the upper list. The actions for starting work are below the queue.
+Double-click a row in either list to walk there. When you enter a field, its row
+is highlighted and the list scrolls to it if needed.
 The plus button on a field card adds that field to the queue and opens the list.
 Add fields in the order you want and choose a mode for the whole queue.
 **Process** harvests, reseeds and stores the remaining crop. **Harvest only**
@@ -168,9 +174,13 @@ and **Stop**; other fields cannot start until it finishes or stops.
 An 8×8 wheat field uses **320 seeds**
 ([five seeds per tile](https://ringofbrodgar.com/wiki/Seeds_of_Wheat)).
 
-![Crop fields window](../images/crop%20fields.png)
+![Crop fields list](../images/field-list.png)
 
-The shared engine supports **wheat, barley, flax, hemp grown for seeds, pipeweed, carrots, turnips, red onions, yellow onions, garlic and leeks**.
+The shared engine supports **wheat, barley, millet, flax, hemp grown for seeds, pipeweed, poppies, carrots, turnips, beetroot, red onions, yellow onions, white onions, garlic, leeks, lettuce, green kale, watermelons, radishes and pumpkins**.
+
+Lettuce heads need **2×1** contiguous inventory cells, watermelons **2×2**, and
+pumpkins **3×3**. The script stockpiles whole watermelons and pumpkins. Keep
+seeds of the corresponding crop in the field's seed storage before running a full cycle.
 
 Leeks are replanted from the mature leek itself, one per tile. Leeks and their
 stacks occupy **1×2 inventory cells, vertically**; transfers, planting loads and cursor returns
@@ -351,13 +361,18 @@ seed packet first. Missing seeds,
 changed plants, unloaded areas, blocked placement, missing water or full storage
 stop the run with progress retained. When seed storage is full before sowing,
 the helper can compare the seeds in the backpack with the seeds in storage and
-sow from that combined supply. After sowing the whole field, the helper
-moves matching seeds from cupboards and chests to barrels in the seed storage
-area. In Harvest only mode, barrels are used when cupboards and chests are full.
-The barrel must already contain the same crop's seeds with matching quality
+sow from that combined supply. The helper moves matching seeds from cupboards
+and chests to barrels in the seed storage area after harvesting in Harvest only
+mode or after sowing the whole field in Process mode.
+For an empty barrel, the helper deposits one packet and checks the reported
+contents before continuing. A filled barrel accepts matching crop and quality,
 rounded to two decimals. When all seeds of that crop in the backpack match, the
-helper deposits them with Shift+Ctrl+right-click. It takes seeds for sowing from
-cupboards and chests.
+helper deposits them with Shift+Ctrl+right-click. For sowing, it uses suitable
+seeds from the backpack, cupboards and chests first. When these run out, it
+takes enough whole packets of the selected crop from the seed barrels for the
+remaining tiles, or fills the available backpack space and sows in batches.
+A seed barrel can serve as the only seed container for grain
+and other packet-seed crops.
 Fields support up to 256 tiles. Sprouted grains and other crops with different
 root, fruit or planting cycles are not supported yet. Further crops can be added
 through profiles in the same engine. Live-server verification is still needed.
@@ -435,6 +450,8 @@ A shovel must be equipped. Clay, sand or soil you already carry is not touched, 
 
 ### Shore scout
 
+![Scout mode selection](../images/scout.png)
+
 Opens a small window and sails the boat along the shore on its own. Every few tiles the boat stops and takes a sample of the water and, when it is in shallow water, of the clay: the same samples as **Measure water quality** and **Measure clay quality**, one after another, with the results in the chat. Then it sails on.
 
 The window sets what to collect (water, clay, mussels or a combination), which side of the boat the shore stays on, and how often to sample (every 2 to 80 tiles). **Start** begins the scout from the boat's current place and **Stop**, **Escape**, a click on the map or closing the window ends it. The boat keeps a tile or two from the shore, goes round points and follows bays, and stops with a message when it is boxed in, stuck or loses the shore.
@@ -443,7 +460,13 @@ The window sets what to collect (water, clay, mussels or a combination), which s
 
 An empty waterskin must be in the inventory for water samples and a shovel must be equipped for clay; clay you already carry must be dropped first. Sand is not sampled yet.
 
+![Sampling and map marker settings](../images/scout-1.png)
+
+![Ocean-edge scouting settings](../images/scout-2.png)
+
 ### Equip in hands
+
+![Equipment switching commands in the action menu](../images/equip.png)
 
 Opens a window with one button for each kind of hand equipment that lies in your inventory: **Equip Bow**, **Equip Boar Spear**, **Equip Sword & Shield** and **Equip Travel Sacks**. A button puts that kind into your hands, and what was in your hands goes back to the inventory. The list follows the inventory while the window is open. The cursor must be empty. The same four actions can still be bound to keys in the key settings.
 
@@ -459,7 +482,7 @@ Enter the pen before starting. Inside a saved pen, collection starts there; outs
 
 Area selection shows a gold crosshair and rectangle cursor, with instructions on hover. Hold the left mouse button and drag around the pen, including your character. **Escape** cancels selection. Empty or mixed-species pens do not replace your saved areas during a collection launch.
 
-**Shift-click the milk command** to open the saved collection areas. Each row shows the area's name and size with icon buttons: ▶ **Collect milk here**, a pencil, **Change boundaries** and a trash can **Delete area**; a pin marks the area containing your character. The footer says which area you are in and has a **Collect here** button. The pencil turns the name into an input (“Cows”, “Sheep”, “Goats”); the ✓ icon or Enter saves it. Names survive login; existing areas are retained as “Area 1”, “Area 2”, and so on until named.
+**Shift-click the milk command** to open **Pens**. Pens for cattle, sheep and goats appear first. Other pens follow, and pens of a known non-dairy species have no milk button. Each row shows the pen's name and size with controls for editing its name, changing its boundaries and deleting it. A pin marks the pen containing your character. The pencil turns the name into an input. Use the ✓ icon or Enter to save it. Existing names and boundaries carry over.
 
 Clicking a row also highlights that area on the ground with a gold outline and
 translucent fill. The area must be loaded. Closing the window removes its preview.

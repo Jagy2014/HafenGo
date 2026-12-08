@@ -6,7 +6,7 @@ The Starfall icon shows a countdown only while a server forecast received after
 Star Gaze is still valid. Unknown or expired forecasts leave the icon without
 numbers; use Star Gaze again to obtain a new estimate.
 
-![Falling star notification](../images/falling%20star.png)
+![Falling star notification](../images/Starfall.png)
 
 ## How triangulation works
 

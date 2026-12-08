@@ -19,13 +19,17 @@ Explore each feature in its own illustrated guide.
 ### 🎛️ Interface & controls
 
 - [**Redesigned interface**](features/interface.md) - Classic 4×4 or sidebar menu, movable toolbars, snapping windows, mirrored HUD, and compact mode.
+- [**Keyboard shortcuts and item transfers**](features/controls.md) - Factory key assignments and how to move items between storage and production objects.
 - [**Redesigned Action Search**](features/action-search.md) - Favorites, history, recipe details, and ingredient search.
 - [**Sky**](features/sky.md) - Day and night drawn by the graphics card: sun, moon phases, clouds and stars.
 
 ### ⚙️ Production & management
 
+- [**Cookbook**](features/cookbook.md) - browse recipes, plan meals, find recipes you can cook, and compare your attributes.
+- [**Integrations**](features/integrations.md) - configure map services and food uploads.
 - [**Quality Roster**](features/quality-roster.md) - Record object quality and display known values on your plans.
-- [**Cattle Roster**](features/cattle-roster.md) - Redesigned livestock overview with automatic removal of slaughtered animals.
+- [**Cattle Roster**](features/cattle-roster.md) - manage pens, compare breeding traits, and select animals for slaughter.
+- [**Crop fields**](features/fields.md) - configure planting and storage areas, then harvest and sow fields in order.
 - [**Village & Claim Planner**](features/claim-plan.md) - Automatically map observed structures, name areas, measure tiles, and export or import plans.
 - [**Cheese Production Assistant**](features/cheese.md) - Cheese aging stages, rack labels, and progression chart.
 - [**Automatic Timers**](features/timers.md) - Production, cheese, siege, claim, and manual timers.
@@ -36,7 +40,7 @@ Explore each feature in its own illustrated guide.
 
 - [**Improved Pathfinding**](features/pathfinding.md) - On by default, with optional horseback navigation.
 - [**Map in a separate window**](features/map-window.md) - Open the live map in its own window and move it to a second monitor.
-- [**Mapping & Exports**](features/mapping.md) - Transfer maps between clients or export images and tiles.
+- [**Map integrations and exports**](features/mapping.md) - Set up a mapper, choose what to share, or transfer map files between clients.
 - [**Session Trail**](features/session-trail.md) - View your route for the current session without recording it.
 - [**Map Icons & Display Settings**](features/map-icons.md) - More icons, animal sounds, and redesigned map controls.
 - [**Meteorite Triangulation**](features/meteorite.md) - Narrow a meteorite search area using Star Gaze observations.
@@ -67,7 +71,7 @@ Detailed guides with screenshots are available throughout the documentation. Sta
 
 ## Privacy
 
-**HafenGo does not send your data to third-party services.** It only sends the data required to connect to and play on the official **Haven & Hearth servers**.
+Map uploads and food contributions are optional. When enabled, the client sends the selected data to the configured service. Public services can display contributed data to other players. The [integrations guide](features/integrations.md) describes what each switch shares.
 
 ## Support development
 

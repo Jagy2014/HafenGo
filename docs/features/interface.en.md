@@ -2,6 +2,26 @@
 
 HafenGo provides a fully configurable in-game interface. You can keep the familiar Haven & Hearth action grid, use an expandable sidebar, and arrange the surrounding panels to suit your screen and play style.
 
+See [keyboard shortcuts and item transfers](controls.md) for all built-in key assignments and the controls for inventories, stockpiles and production objects.
+
+## Map and cookbook integrations
+
+Open **Options → Integrations** to configure uploads. The [integration guide](integrations.md) explains the services, upload links, and sharing switches.
+
+## In-game cookbook reference
+
+The [Cookbook guide](cookbook.md) covers the four tabs, recipe sources, and the in-game food forecast.
+
+## Game Journal
+
+Open **Game Journal** from the root action menu to search game objects, save favorite cards, and browse the curiosity, skill, and cheese references. Map icon settings can open the matching journal card when one is available. The catalog ships with the client.
+
+![An object entry in the Game Journal](../images/game-journal.png)
+
+![Curiosity comparison table](../images/game-journal-curio.png)
+
+![Skills, prerequisites, and unlocks](../images/game-journal-skills.png)
+
 ## Sign-in and character selection
 
 Sign-in shows the traveler by the fire; character selection uses the blue Ring of Brodgar landscape without the traveler. Log out sits below New character. Both buttons have the same width. Account badges sit to the right of the character at the height of the character list.
@@ -87,6 +107,8 @@ HafenGo also displays **tree growth stages**, helping you identify how far trees
 In **Options → Interface display → Menu**, **Menu type** has two choices: **Grid** and **Strip**. There is no other menu type.
 
 **Grid** (the classic menu) preserves the familiar 4×4 action hierarchy and navigation. **Side** puts it in the bottom-left or bottom-right corner. **Xtensions menu** chooses how the extended commands open: **Normal (4×4)**, **Upward (4×12)** or **Sideways (12×4)**.
+
+**Strip** shows the same actions and nested categories as the 4×4 grid. If the root list does not fit on screen, scroll it with the mouse wheel.
 
 ### Classic menu layouts
 
@@ -205,7 +227,7 @@ and the text has only a thin outline. Action cancellation is unchanged.
 
 The **Quest journal** is a movable window that keeps active quests and objectives visible. Chat can be repositioned and resized. The equipment strip can be arranged vertically or horizontally, with configurable visible slots. Chat, the quest journal, and the map snap to each other and to the edges of the screen. Action toolbars also snap together.
 
-An equipped bow shows the total number of carried arrows in its lower-right corner on the equipment strip. This includes loose arrows, stacks, nested bags and the equipped quiver, even when their windows are closed. Hover over the bow to see the quantity and average quality of each arrow type below its normal statistics. Averages are weighted by the number of arrows, including packets. A question mark means the count or quality is not yet known.
+A bow in your hands, inventory or belt shows the total number of arrows you carry, including packets, nested bags and quivers. A quiver shows only the arrows it contains. The tooltips list the quantity and average quality of each arrow type. Averages are weighted by the number of arrows, including packets. A question mark means the count or quality is still unknown. When quality is shown at the bottom, the arrow count moves to the top-right.
 
 ![Arrows carried on the equipment strip, with the quantity and average quality in the tooltip](../images/arrows%20left.png)
 
@@ -225,7 +247,7 @@ Resize **chat and the quest journal** using the visible stripes in the **outer b
 
 Chat, the journal and the map have a matching gold grip in the **bottom-right corner**, above their contents. Drag right and down while keeping the top and left edges fixed. The entire 20×20 square accepts a drag, including the space between the stripes. Double-click the map's right corner to restore its previous size.
 
-![Quest journal open with active quest objectives](../images/quest-log.jpg)
+![Quest journal with active objectives](../images/quest-journal.png)
 
 ## Fonts
 
@@ -238,9 +260,13 @@ on other server belt pages are not imported automatically. Existing saved
 additional-toolbar layouts and their bindings are preserved. Add actions by
 dragging their menu icons onto a slot; right-click a shortcut to remove it.
 
+## Cave layers
+
+Left-click **Cave layers** to toggle the overlay. The first activation opens level 1. Right-click to choose one of nine levels and adjust its opacity. The next activation uses the last selected level.
+
 ## Compact interface
 
-Press **Alt+Space** to toggle compact UI. During combat, the client can automatically hide nonessential windows and toolbars to keep the action visible. The shortcut also works outside combat. You can restore the full interface without losing your preferred layout.
+Press **Alt+Space** to toggle compact UI. During combat, the client can automatically hide nonessential windows and toolbars to keep the action visible. The shortcut also works outside combat. The map displays the shortcut for restoring the panels. The compact map keeps marker icons visible and hides their names. Drag its top-right corner to resize it.
 
 To turn off automatic hiding, enable **Keep interface visible in combat** under **Options → Combat settings**.
 

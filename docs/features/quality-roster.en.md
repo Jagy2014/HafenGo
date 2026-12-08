@@ -2,7 +2,7 @@
 
 The **Quality Roster** keeps a journal of quality values observed on objects and resources.
 
-![Quality Roster](../images/quality%20raster.png)
+![Quality Roster](../images/quality-journal.png)
 
 ## Two Q buttons in Xtensions menu
 

@@ -46,11 +46,15 @@ plugins:
             Home: Главная
             Interface & controls: Интерфейс и управление
             Customizable interface: Настраиваемый интерфейс
+            Keyboard shortcuts and item transfers: Клавиши и перенос предметов
             Action Search: Поиск действий
             Sky: Небо
             Production & management: Производство и управление
+            Cookbook: Кулинарная книга
+            Integrations: Интеграции
+            Crop fields: Обработка полей
             Quality Roster: Журнал качества
-            Cattle Roster: Журнал животных
+            Cattle Roster: Список скота
             Village & Claim Planner: Планировщик деревни и владений
             Cheese Assistant: Помощник сыровара
             Automatic Timers: Автоматические таймеры
@@ -60,7 +64,7 @@ plugins:
             Navigation & exploration: Навигация и исследование
             Improved Pathfinding: Поиск пути
             Map in a separate window: Карта в отдельном окне
-            Mapping & Exports: Карта и экспорт
+            Map integrations and exports: Интеграции карты и экспорт
             Session Trail: Маршрут сессии
             Map Icons & Settings: Значки и настройки карты
             Meteorite Triangulation: Поиск метеоритов
@@ -79,12 +83,16 @@ nav:
   - Home: index.md
   - Interface & controls:
       - Customizable interface: features/interface.md
+      - Keyboard shortcuts and item transfers: features/controls.md
       - Action Search: features/action-search.md
       - Sky: features/sky.md
   - Production & management:
+      - Cookbook: features/cookbook.md
+      - Integrations: features/integrations.md
       - Storage & stockpiles: features/storage.md
       - Quality Roster: features/quality-roster.md
       - Cattle Roster: features/cattle-roster.md
+      - Crop fields: features/fields.md
       - Village & Claim Planner: features/claim-plan.md
       - Cheese Assistant: features/cheese.md
       - Automatic Timers: features/timers.md
@@ -93,7 +101,7 @@ nav:
   - Navigation & exploration:
       - Improved Pathfinding: features/pathfinding.md
       - Map in a separate window: features/map-window.md
-      - Mapping & Exports: features/mapping.md
+      - Map integrations and exports: features/mapping.md
       - Session Trail: features/session-trail.md
       - Map Icons & Settings: features/map-icons.md
       - Meteorite Triangulation: features/meteorite.md
