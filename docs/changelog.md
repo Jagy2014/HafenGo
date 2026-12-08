@@ -2,6 +2,32 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.5.0 - upcoming
+
+- **Second window in Steam.** Start HafenGo through Steam, click the HafenGo logo next to Discord on the login screen or choose **Open second window** in Options, and sign in to a second Haven & Hearth account. Please test that both windows can run at the same time and that the first keeps working after you close the second. Let us know your operating system and how both windows performed. If testing goes well, future versions of HafenGo will be released exclusively through Steam Workshop. On Apple Silicon, the JVM heap limit is 2 GB per window.
+- **Cattle Roster:** Saved pens, grouping by species and sex, breeding scores based on your chosen traits, and indicators for the best candidates. Memorize all animals in a pen, select animals for slaughter, and optionally butcher each carcass. The client warns if young animals would be left without an adult female in the pen.
+- **Integrations:** Configure HafenGo, Kami, Dafels, and compatible map services in one window, with separate map and food switches. Request a shared HafenGo key in the client. Automatic and one-time HafenGo map uploads include natural resources, Thingwalls, provinces, quest givers, and both claim layers.
+- **Cookbook:** The built-in HafenGo catalogue includes search, favorites, W16 and W16.2 filters, and custom imports. Food planner uses the character's current food data. Top recipes suggests up to five learned recipes, and Balance highlights low base attributes.
+- **Game Journal:** Available to everyone under Xtensions → Journals, with reference cards, curiosity comparisons, and skill prerequisite chains. You can also open a card from the map icon settings.
+- **Map:** Nine cave overlays with adjustable opacity and alignment when using mineholes. Native claim layers appear on the map, including layers from imported .hmap files. W16.2 supports a local base map.
+- **Crop fields:** The queue has its own list. Field settings can be edited while paused. Planting can take seeds from a barrel when the cupboard has none. Harvest-only jobs also return seeds to the barrel. Field cards record harvest and sowing quality.
+- **Interface and shortcuts:** HafenGo's default shortcuts are similar to Ender's. Enable **Alternative keybindings** in the keybinding settings for a layout closer to Hurricane's. Action shortcuts can be rebound individually. Gestures for moving items between containers are fixed, and hotbar bindings are shared by both profiles. Added configurable letter shortcuts for the action menu and scale presets. The 4×4 grid and sidebar share the same actions. Inventory and world-object searches are available through Action Search and shortcuts.
+- **Inventory and timers:** Bows and quivers show arrow counts. Transfer matching items by quality with Shift+Alt+LMB (highest first) or Shift+Alt+RMB (lowest first). Bulk transfers support Fine and Grand Study Desks. Burning dugouts display a countdown above the object and an entry in the timer journal.
+
+## v1.4.3
+
+- **Local data:** Steam, the launcher, and direct starts share separate record files in `~/.haven/HafenGo-data/records/`. Small saves update only the affected file. Existing ZIP records are migrated and checked byte for byte, with their world and character keys intact. Map caches, exports, and logs keep their existing paths.
+- **Inventory:** Restored bulk weights such as `0.50` for salt on item icons. Shift+Ctrl transfers seed packets of the same crop together even when their quantities differ.
+- **Stockpiles:** Hold Space to see the material name on stone piles whose contents the client has identified.
+- **Account screens:** Added a Discord invite in the bottom-right corner at sign-in and character selection, moved server status to the top left, and aligned the saved account controls. The changelog text is easier to read, and the support tooltip now says HafenGo.
+- **Crop fields:** Double-clicks work in saved fields and the container overview when the system supplies no usable interval. The seed cupboard stays open for the final count when no barrel needs to be visited.
+
+## v1.4.2
+
+- Fixed how custom map marker icons are stored. References to HafenGo-only icons could crash other clients when they opened a shared map. Existing markers are migrated to a compatible format.
+- Consolidated separate local working files into a single archive in `~/.haven/HafenGo-data/`, shared by Steam, the launcher and direct starts. The client imports older records and leaves the original copies, map cache, exports and logs in place.
+- Client settings and remembered cupboard icons, timers and stockpiles carry over when switching between Steam and the launcher. Settings use `HafenGo-prefs.xml`; the old XML and its unused empty lock are removed only after verification.
+
 ## v1.4.1
 
 - **Quality Journal:** Add Quality ends server inspection after one reading. You can interact with the world normally as soon as the server clears the inspection cursor.
