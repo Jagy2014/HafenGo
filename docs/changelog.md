@@ -2,7 +2,7 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
-## v1.5.0 - upcoming
+## v1.5.0
 
 - **Second window in Steam.** Start HafenGo through Steam, click the HafenGo logo next to Discord on the login screen or choose **Open second window** in Options, and sign in to a second Haven & Hearth account. Please test that both windows can run at the same time and that the first keeps working after you close the second. Let us know your operating system and how both windows performed. If testing goes well, future versions of HafenGo will be released exclusively through Steam Workshop. On Apple Silicon, the JVM heap limit is 2 GB per window.
 - **Cattle Roster:** Saved pens, grouping by species and sex, breeding scores based on your chosen traits, and indicators for the best candidates. Memorize all animals in a pen, select animals for slaughter, and optionally butcher each carcass. The client warns if young animals would be left without an adult female in the pen.
