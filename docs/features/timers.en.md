@@ -1,5 +1,7 @@
 # Automatic timers
 
+![](../images/xtensions/timers.png){ .xtension-icon }
+
 HafenGo automatically creates background timers for supported in-game processes as they are observed, then notifies you when they are ready. Spend less time repeatedly checking production equipment and more time playing.
 
 **Supported processes include:**
@@ -19,4 +21,4 @@ All countdowns are collected in one window with **Automatic**, **Cheese**, and *
 
 [Timers and supported processes](timers.en.md)
 
-[Back to features](../../README.md#features)
+[Back to features](../index.md#features)

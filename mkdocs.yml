@@ -46,6 +46,8 @@ plugins:
             Home: Главная
             Interface & controls: Интерфейс и управление
             Customizable interface: Настраиваемый интерфейс
+            Game Journal: Игровой журнал
+            Trees and bushes: Деревья и кусты
             Keyboard shortcuts and item transfers: Клавиши и перенос предметов
             Action Search: Поиск действий
             Sky: Небо
@@ -60,6 +62,8 @@ plugins:
             Automatic Timers: Автоматические таймеры
             Storage & stockpiles: Хранилища и склады
             Automation & Xtensions: Автоматизация и Xtensions
+            Building designer: Дизайн построек
+            Milking and shearing: Сбор молока и стрижка
             Local client data: Локальные данные клиента
             Navigation & exploration: Навигация и исследование
             Scout: Скаут
@@ -80,10 +84,13 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+      toc_depth: "2-2"
 nav:
   - Home: index.md
   - Interface & controls:
       - Customizable interface: features/interface.md
+      - Game Journal: features/game-journal.md
+      - Trees and bushes: features/plant-display.md
       - Keyboard shortcuts and item transfers: features/controls.md
       - Action Search: features/action-search.md
       - Sky: features/sky.md
@@ -98,6 +105,8 @@ nav:
       - Cheese Assistant: features/cheese.md
       - Automatic Timers: features/timers.md
       - Automation & Xtensions: features/scripts.md
+      - Building designer: features/building-designer.md
+      - Milking and shearing: features/livestock-scripts.md
       - Local client data: features/local-data.md
   - Navigation & exploration:
       - Scout: features/scout.md

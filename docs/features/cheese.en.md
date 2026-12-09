@@ -1,5 +1,7 @@
 # Cheese production assistant
 
+![](../images/xtensions/cheese.png){ .xtension-icon }
+
 Follow cheese progression for cow, sheep, and goat milk. Inspect aging stages and expected products, see labels on racks, and track observed batches in the **Cheese** tab of Timers.
 
 ![Cheese rack with aging stages](../images/cheese%202.png)

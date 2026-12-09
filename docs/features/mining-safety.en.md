@@ -8,6 +8,8 @@ The markings are a planning aid, **not a guarantee that a tile is safe to mine**
 
 ## Minesweeper: enable annotation mode
 
+![](../images/xtensions/minesweeper.png){ .xtension-icon }
+
 Open the **Mining** section of the action menu and choose **Minesweeper** to enable the annotation cursor.
 
 While this cursor is active, clicks on cave tiles are used for marking and inspecting clues; they are **not sent to the game server as mining actions**.
@@ -73,6 +75,8 @@ Control this behavior with its **separate checkbox in Settings → Mining Safety
 ## Mine-support ranges and overlays
 
 HafenGo can show mine-support coverage and configurable ranges for supported world objects. You can use these overlays alongside your annotations when planning where to mine.
+
+**Alt+left-click** (**Option+left-click** on macOS) a built support, column, or beam to toggle all mining support ranges and reset individual overrides. **Alt+right-click** (**Option+right-click** on macOS) toggles only the clicked object. These controls affect the display for the current game session.
 
 The coverage display relies on loaded objects and the information currently available to the client. A colored support area or an apparently consistent set of clues should never be treated as a promise of protection against cave-ins.
 

@@ -12,4 +12,4 @@ The route is **temporary and is not saved or recorded to disk**. It is not a per
 
 ![The minimap with the trail in a cave](../images/cave-map.png)
 
-[Back to features](../../README.md#features)
+[Back to features](../index.md#features)

@@ -1,6 +1,6 @@
 # Scout
 
-Open **Xtensions → Scout**. Choose a scouting mode for travel on foot or by boat.
+![](../images/xtensions/scout.png){ .xtension-icon } Open **Xtensions → Scout**. Choose a scouting mode for travel on foot or by boat.
 
 ![Scout mode selection](../images/scout.png)
 

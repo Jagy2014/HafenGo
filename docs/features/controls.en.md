@@ -2,15 +2,9 @@
 
 [Keyboard shortcuts](#keys) · [Item transfers](#transfers)
 
-The comparison lists the shipped controls. The alternative bindings were checked against a source snapshot. In HafenGo, **Options → Keybindings** lists the original controls, additional commands, toolbars and combat keys. To change one, select its field and press a key combination. **Backspace** restores the default, **Delete** clears the assignment, and **Esc** cancels capture.
+Open **Options → Keybindings**. Click a field and press your shortcut. **Backspace** restores it, **Delete** clears it, and **Esc** cancels. On Mac, **Alt** is **Option (⌥)**. To close the client use **⌘Q** on Mac or **Alt+F4** on Windows.
 
-On macOS, **Alt** in these tables means **Option (⌥)**. On an external keyboard with dual labels, use the Mac label. For example, **Option+S** opens the Study window.
-
-To quit the client on macOS, press **Command+Q (⌘Q)**. HafenGo asks you to confirm. On Windows, **Alt+F4** closes the active client window, just like its **×** button. These are system shortcuts. The in-game **Log out** action has its own row in the table.
-
-**Unassigned** means an action has a shortcut row but ships without a key. **Menu** means the command is available from a menu, button or settings. **Resource key** means the shortcut follows the action resource or server widget. A dash means no equivalent control was found in the reviewed client.
-
-In the **Can rebind?** column, **Yes** means you can change or assign a shortcut in settings or by using the button binding picker. **No** covers fixed keys and gestures, buttons without shortcut support, and controls exclusive to another client. The refill-water command itself can be assigned a key.
+**Unassigned** means you can add a key. **Menu** means the action is available through the UI. **Resource key** comes from the game resource or widget. **Can rebind?** covers the settings and the button binding picker.
 
 ## Keyboard shortcuts { #keys }
 
@@ -213,6 +207,8 @@ HafenGo's default shortcuts are similar to Ender's. If you prefer Hurricane's la
 Where the Default column shows a dash, alternative shortcuts are listed for comparison.
 
 In the alternative profile, **Shift+Alt+A** opens the actions list, **Shift+Alt+X** the crafting database, **Shift+Alt+W** the nearest gate, **Shift+Alt+R** object radii, and **Ctrl+Alt+C** the recipe list. **Ctrl+arrow keys** retain incremental camera controls. The arrow keys on their own snap the camera to the compass directions.
+
+For objects listed under **Xtensions → Object radii**, **Alt+left-click** an object to toggle its whole group or **Alt+right-click** to toggle just that object. Use **Option** on macOS. This works for beehives, feeding troughs, mound beds, village banners, and mining supports.
 
 **Enable action menu shortcuts** applies to both profiles. With it enabled, the 4×4 action menu uses letters without Alt. You can turn the grid shortcuts off independently of the rest of the keyboard.
 

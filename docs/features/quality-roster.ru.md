@@ -4,6 +4,10 @@
 
 ## Два действия Q
 
+![](../images/xtensions/record-quality.png){ .xtension-icon }
+
+![](../images/xtensions/roster.png){ .xtension-icon }
+
 - Кнопка **Q** открывает журнал качества.
 - Действие с **Q и стрелкой** записывает качество выбранного объекта, когда информация доступна.
 

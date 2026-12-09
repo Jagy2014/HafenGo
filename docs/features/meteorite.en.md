@@ -26,4 +26,4 @@ The map shows your observations while the starfall event is active, allowing you
 
 *Triangulation helps estimate the landing area; it does not reveal the exact impact location.*
 
-[Back to features](../../README.md#features)
+[Back to features](../index.md#features)

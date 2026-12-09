@@ -1,5 +1,7 @@
 # Crop fields
 
+![](../images/xtensions/wheat-fields.png){ .xtension-icon }
+
 Open **Xtensions → Farming → Process field**. If your character is standing inside a configured field, the assistant starts processing it and opens its field card. **Shift+click** the command or click **All fields** to open the list without starting work.
 
 ![Fields list with the crop filter and queue button](../images/field-list.png)

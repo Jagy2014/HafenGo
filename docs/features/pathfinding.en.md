@@ -6,4 +6,4 @@ HafenGo reworks the default pathfinding to make everyday movement smoother and l
 - **Not used during combat, while swimming, or when traveling by boat.**
 - **Horseback pathfinding** is supported but disabled by default; enable it separately in settings.
 
-[Back to features](../../README.md#features)
+[Back to features](../index.md#features)

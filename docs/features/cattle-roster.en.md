@@ -1,5 +1,7 @@
 # Cattle Roster
 
+![](../images/xtensions/cattle-roster.png){ .xtension-icon }
+
 Open **Xtensions → Journals → Cattle Roster**. The illustrated tabs show all remembered animals by species. Use the pen selector to see which animals are in a particular enclosure.
 
 ![Cattle Roster grouped by pen and sex](../images/cattle-roster-2.png)

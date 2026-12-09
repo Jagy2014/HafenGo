@@ -2,6 +2,16 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.5.1
+
+- **Building designer.** Preview colors and materials on supported structures, or left-click a built structure with Inspect to load its appearance. The designer lists how much of each material to use. Construction signs can save a material plan and track progress in a side panel.
+- **Village Journal.** Start a survey manually from the journal. Scan with a small widget, pause outside your claim, and resume when you return. Fixed the plan window getting stuck on close.
+- **Trees and bushes.** An optional filter shows stumps once your character has collected the regular discoveries for that species.
+- **Cookbook.** Browse grouped recipe variants, ingredients, update dates, and recorded satiation effects. Filter by W16, W16.2, or untagged recipes. Cooking and eating record food observations without hovering.
+- **Map.** Use one HafenGo key for W16 and W16.2. One-time map uploads retry slow tile requests. Right-click Markers to cycle labels and markers, and hover for a tooltip below the pointer. The tile grid has a light line with a dark outline.
+- **Radii and mining.** Toggle a group of coverage circles with Alt+left-click or one object with Alt+right-click. Added village banner coverage. Highlighted cave rock names appear immediately.
+- **Other fixes.** Reduced map trail rendering work, kept lowered fence previews above ground, and fixed the action indicator for digging progress.
+
 ## v1.5.0
 
 - **Second window in Steam.** Start HafenGo through Steam, click the HafenGo logo next to Discord on the login screen or choose **Open second window** in Options, and sign in to a second Haven & Hearth account. Please test that both windows can run at the same time and that the first keeps working after you close the second. Let us know your operating system and how both windows performed. If testing goes well, future versions of HafenGo will be released exclusively through Steam Workshop. On Apple Silicon, the JVM heap limit is 2 GB per window.

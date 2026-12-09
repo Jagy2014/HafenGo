@@ -1,55 +1,51 @@
-# HafenGo Client
+# HafenGo
 
-**A custom client for Haven & Hearth**
+An independent Haven & Hearth client with a customizable interface and tools for production, village management, and exploration. Available in English and Russian.
 
-*Plan your village. Simplify production. Explore with better tools.*
-
-[Features](#features) · [Documentation](#documentation) · [Privacy](#privacy) · [Support development](#support-development) · [Screenshots](#screenshots)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3842051953) · [Standalone launcher](https://github.com/Jagy2014/HafenGo/releases/latest) · [Changelog](changelog.md)
 
 ![HafenGo character selection screen](images/buymeacoffee-bottom.png)
 
-Built on top of the original (vanilla) Haven & Hearth client, HafenGo is an independent, unofficial custom client focused on improving everyday gameplay through a customizable interface and tools for village management, production, exploration, mining, and more.
-
-**Languages:** English and Russian (approximately 98% of the client translated into Russian) · **Technology:** Java 22 / Apache Ant
-
 ## Features
-
-Explore each feature in its own illustrated guide.
 
 ### 🎛️ Interface & controls
 
-- [**Redesigned interface**](features/interface.md) - Classic 4×4 or sidebar menu, movable toolbars, snapping windows, mirrored HUD, and compact mode.
-- [**Keyboard shortcuts and item transfers**](features/controls.md) - Factory key assignments and how to move items between storage and production objects.
-- [**Redesigned Action Search**](features/action-search.md) - Favorites, history, recipe details, and ingredient search.
-- [**Sky**](features/sky.md) - Day and night drawn by the graphics card: sun, moon phases, clouds and stars.
+- [Redesigned interface](features/interface.md)
+- [Game Journal](features/game-journal.md)
+- [Trees and bushes](features/plant-display.md)
+- [Keyboard shortcuts and item transfers](features/controls.md)
+- [Redesigned Action Search](features/action-search.md)
+- [Sky](features/sky.md)
 
 ### ⚙️ Production & management
 
-- [**Cookbook**](features/cookbook.md) - browse recipes, plan meals, find recipes you can cook, and compare your attributes.
-- [**Integrations**](features/integrations.md) - configure map services and food uploads.
-- [**Quality Roster**](features/quality-roster.md) - Record object quality and display known values on your plans.
-- [**Cattle Roster**](features/cattle-roster.md) - manage pens, compare breeding traits, and select animals for slaughter.
-- [**Crop fields**](features/fields.md) - configure planting and storage areas, then harvest and sow fields in order.
-- [**Village & Claim Planner**](features/claim-plan.md) - Automatically map observed structures, name areas, measure tiles, and export or import plans.
-- [**Cheese Production Assistant**](features/cheese.md) - Cheese aging stages, rack labels, and progression chart.
-- [**Automatic Timers**](features/timers.md) - Production, cheese, siege, claim, and manual timers.
-- [**Storage & Production Visibility**](features/storage.md) - Cupboard contents, stockpile identification, and object labels.
-- [**Automation & Xtensions**](features/scripts.md) - Helpers for fuel, workstations, crops, animals, and other repetitive tasks.
-- [**Scout**](features/scout.md) - boat and foot exploration, sampling, and routes.
+- [Cookbook](features/cookbook.md)
+- [Integrations](features/integrations.md)
+- [Quality Roster](features/quality-roster.md)
+- [Cattle Roster](features/cattle-roster.md)
+- [Crop fields](features/fields.md)
+- [Village & Claim Planner](features/claim-plan.md)
+- [Cheese Production Assistant](features/cheese.md)
+- [Automatic Timers](features/timers.md)
+- [Storage & Production Visibility](features/storage.md)
+- [Automation & Xtensions](features/scripts.md)
+- [Building designer](features/building-designer.md)
+- [Milking and shearing](features/livestock-scripts.md)
 
 ### 🗺️ Navigation & exploration
 
-- [**Improved Pathfinding**](features/pathfinding.md) - On by default, with optional horseback navigation.
-- [**Map in a separate window**](features/map-window.md) - Open the live map in its own window and move it to a second monitor.
-- [**Map integrations and exports**](features/mapping.md) - Set up a mapper, choose what to share, or transfer map files between clients.
-- [**Session Trail**](features/session-trail.md) - View your route for the current session without recording it.
-- [**Map Icons & Display Settings**](features/map-icons.md) - More icons, animal sounds, and redesigned map controls.
-- [**Meteorite Triangulation**](features/meteorite.md) - Narrow a meteorite search area using Star Gaze observations.
+- [Scout](features/scout.md)
+- [Improved Pathfinding](features/pathfinding.md)
+- [Map in a separate window](features/map-window.md)
+- [Map integrations and exports](features/mapping.md)
+- [Session Trail](features/session-trail.md)
+- [Map Icons & Display Settings](features/map-icons.md)
+- [Meteorite Triangulation](features/meteorite.md)
 
 ### ⛏️ Mining & combat
 
-- [**Reimagined Minesweeper**](features/mining-safety.md) - Mark cave tiles, inspect dust clues, and manage mining safety options.
-- [**Combat Assistance**](features/combat.md) - Animal auto-combat and a compact combat interface.
+- [Reimagined Minesweeper](features/mining-safety.md)
+- [Combat Assistance](features/combat.md)
 
 ## Getting started
 
@@ -62,13 +58,9 @@ The launcher is **not code-signed yet**, so the system warns you the first time.
 
 The launcher does not update itself: when a newer launcher exists, it tells you once and its **New launcher…** button opens the download page. Client versions and game data are stored separately (`%LOCALAPPDATA%\Hearthborn` on Windows, `~/Library/Application Support/Hearthborn` on macOS, `~/.local/share/hearthborn` on Linux) and stay when you replace the launcher.
 
-To explore the available features and controls, start with the [interface guide](features/interface.md) and [automation guide](features/scripts.md).
-
 ## Documentation
 
-Detailed guides with screenshots are available throughout the documentation. Start with the [interface guide](features/interface.md) or [storage and stockpiles](features/storage.md), or use the feature links above to open individual guides.
-
-**Note:** Timers, quality information, maps, and automation rely on data actually observed by the client. They do not reveal unexplored information or guarantee successful actions.
+Start with the [interface](features/interface.md), [controls](features/controls.md), or [automation](features/scripts.md).
 
 ## Privacy
 
@@ -76,9 +68,7 @@ Map uploads and food contributions are optional. When enabled, the client sends 
 
 ## Support development
 
-HafenGo is free for everyone. Donations are voluntary and help support continued development, bug fixes, and new features. They do not unlock exclusive features or provide in-game advantages.
-
-**[❤️ Support HafenGo on Buy Me a Coffee](https://buymeacoffee.com/hearthborn_client)**
+[Support HafenGo on Buy Me a Coffee](https://buymeacoffee.com/hearthborn_client).
 
 ## Credits and license
 

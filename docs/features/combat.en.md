@@ -52,12 +52,24 @@ place the held item manually. Escape stops pending switch steps. Bow entry
 releases inherited combat actions and pauses melee assistance without changing
 the Auto setting. Manual combat cards and weapon shortcuts retain their usual behavior.
 
-The bow icon in the equipment strip shows the total carried arrows. Its tooltip
-lists quantities and average quality by arrow type, including packets and quivers.
+A bow in your hands, inventory or belt shows your total carried arrows. A quiver
+shows its own contents. The tooltip lists quantities and average quality by arrow type.
 
 ![Bow combat: shooting from range](../images/combat-bow.png)
 
 ![Total arrows on the equipment strip and the arrow tooltip](../images/arrows-left.png)
+
+## Xtensions combat commands
+
+![](../images/xtensions/combat-tools.png){ .xtension-icon } **Xtensions → Combat**
+
+- ![](../images/xtensions/aggro-nearest-wild.png){ .xtension-icon } Attack nearest eligible target
+- ![](../images/xtensions/mark-next-wild.png){ .xtension-icon } Mark the next wild animal
+- ![](../images/xtensions/attack-marked-wild.png){ .xtension-icon } Attack the marked animal
+- ![](../images/xtensions/shoot-marked-wild.png){ .xtension-icon } Shoot the marked animal
+- ![](../images/xtensions/clear-player-damage.png){ .xtension-icon } Clear player damage
+- ![](../images/xtensions/clear-all-damage.png){ .xtension-icon } Clear all damage
+- ![](../images/xtensions/combat-school-1.png){ .xtension-icon } ![](../images/xtensions/combat-school-2.png){ .xtension-icon } ![](../images/xtensions/combat-school-3.png){ .xtension-icon } ![](../images/xtensions/combat-school-4.png){ .xtension-icon } ![](../images/xtensions/combat-school-5.png){ .xtension-icon } Activate saved combat school 1–5
 
 ## Compact interface
 
@@ -67,4 +79,4 @@ The compact combat interface temporarily hides nonessential windows and widgets 
 
 ![Compact combat interface](../images/combat-started.png)
 
-[Interface customization](interface.en.md) · [Back to features](../../README.md#features)
+[Interface customization](interface.en.md) · [Back to features](../index.md#features)
