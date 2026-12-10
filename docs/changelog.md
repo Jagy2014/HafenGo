@@ -2,6 +2,13 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.5.2
+
+- **Share with HafenGo.** If an upload is still off, the client can offer to share surface maps and food observations with HafenGo when you enter W16 or W16.2. Choose either or both and confirm with Share. The invitation includes links to both websites and an option to hide it permanently.
+- **Inspect and building designer.** Left-click with Inspect to check quality as usual. Hold Alt (Option on Mac) while left-clicking a supported structure to open the designer with its original materials.
+- **Russian map translation.** The Garefowl icon now shows the Russian name «Бескрылая гагарка».
+- **Map.** The surface grid skips black and unexplored areas. While you are aboard a supported boat, a red top-down boat marker replaces your player arrow and turns with the vessel.
+
 ## v1.5.1
 
 - **Building designer.** Preview colors and materials on supported structures, or left-click a built structure with Inspect to load its appearance. The designer lists how much of each material to use. Construction signs can save a material plan and track progress in a side panel.
