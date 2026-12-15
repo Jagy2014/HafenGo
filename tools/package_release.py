@@ -9,7 +9,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 JARS = ('hafen.jar', 'hafen-panama.jar', 'hafen-res.jar', 'builtin-res.jar',
         'jogl-all.jar', 'gluegen-rt.jar', 'lwjgl-fat.jar', 'lwjgl-awt.jar',
-        'lwjgl-opengl-fat.jar', 'steamworks4j.jar')
+        'lwjgl-opengl-fat.jar', 'steamworks4j.jar', 'sqlite-jdbc.jar')
 NATIVE = re.compile(r'(?:jogl-all|gluegen-rt|steamworks4j)-natives-[a-z0-9-]+\.jar')
 TOKEN = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,79}')
 CONFIG = '''haven.server=game.havenandhearth.com

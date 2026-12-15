@@ -1,35 +1,79 @@
 # Scout
 
-![](../images/xtensions/scout.png){ .xtension-icon } Open **Xtensions → Scout**. Choose a scouting mode for travel on foot or by boat.
-
-![Scout mode selection](../images/scout.png)
+![](../images/xtensions/scout.png){ .xtension-icon } Open **Xtensions → Scout**. Choose a mode, review its settings, and click **Start**. Board a boat for water modes. Start outdoors for land modes.
 
 ## Scout by boat
 
-| Mode | What it does |
+| Mode | When to use it | How the boat travels |
+| --- | --- | --- |
+| **Scout and take samples** | To measure water or clay quality or collect mussels. | Follows the shore and stops at the chosen interval. |
+| **Shallows scout** | To uncover riverbanks, bays, and channels. | Follows the shore, steers around obstacles, and keeps moving without sampling stops. |
+| **Explore ocean edge** | To follow a boundary between depths. | **Near the high seas edge** follows the navigable side of the high seas boundary. **Near the deep ocean edge** stays on the deep-water side of the coastal shallows. Start near the boundary you chose. |
+| **Explore uncharted areas by boat** | To uncover black areas of the map, including those away from shore. | Finds the nearest reachable edge of explored water on the saved map and replans as it reveals new tiles. It excludes the deepest ocean tiles. |
+
+All boat scouting modes and **Sail here** leave a 12-tile buffer outside each visible walrus’s red danger circle. If a walrus moves close, the boat looks for a way out that keeps its distance from the others.
+
+Use **Edge on the right** to keep the shore or depth boundary on the right as you travel. Clear the checkbox to keep it on the left.
+
+Shallows scout can move offshore to go around a wide reed bed in open water, then rejoin the shore farther along its course. If the boat returns to the same obstruction, the scout looks for a different place to rejoin the shore.
+
+![Choosing the ocean boundary and which side to keep it on](../images/scout-2.png)
+
+### Take samples
+
+Select **Water**, **Clay**, **Mussels**, or a combination. Set the interval between stops from 2 to 80 game tiles. For water, carry an empty waterskin. For clay, equip a shovel, remove any clay already in your inventory, and start near shallow water.
+
+When sampling water or clay, the scout picks mussels within six tiles of the stop. With only mussels selected, the boat can sail to clusters within twenty tiles.
+
+![Sampling options and sample markers](../images/scout-1.png)
+
+Results appear in System chat. **Show sample markers** controls visibility of saved samples on the minimap and world map. Right-click a sample marker or the travel-trail button to clear samples and trails. For commands that take individual samples, see the [automation guide](scripts.md).
+
+## Scout on land
+
+| Mode | How it chooses the route |
 | --- | --- |
-| **Scout and take samples** | Follows the shore, stopping for water and clay samples and collecting mussels. |
-| **Shallows scout** | Explores the shallow coastal strip by boat. |
-| **Explore ocean edge** | Follows the high seas edge or the edge of the deep ocean. Choose a route and the side to keep the edge on, then click **Start**. |
+| **Explore on foot** | Chooses the next area based on the terrain around your character. The scout can turn and travel through familiar ground as it explores. |
+| **Explore uncharted areas on foot** | Uses the saved map to find the nearest reachable black area, then looks for the next edge as it reveals tiles. Use it when reaching unexplored ground requires a walk through mapped territory first. |
+| **Follow the coast on foot** | Follows the shoreline from land. Start near the shore and choose the side with **Edge on the right**. |
+| **Follow a compass course** | Travels north, east, south, or west. The scout goes around obstacles and tries to return to the chosen course. |
 
-![Ocean route and edge side settings](../images/scout-2.png)
+On foot, the scout pauses for a drink from an available vessel when stamina falls. It uses the threshold in the auto-drink settings, or 50% when that setting is **Off**. When retreating from an attacking animal, it switches to running if available and restores the previous speed when it stops.
 
-In sampling mode, choose **Water**, **Clay**, **Mussels**, or a combination. The interval between stops is adjustable from 2 to 80 tiles. Water sampling requires an empty waterskin in your inventory. Clay sampling requires an equipped shovel and shallow water. Remove any clay you are already carrying before sampling.
+### Scout on horseback
 
-With water or clay selected, the scout picks mussels within six tiles of the stop. With only mussels selected, the boat can sail to clusters within twenty tiles.
+You can start **Explore uncharted areas on foot** while already riding a horse. The scout then rides over dry ground. Dismount to start the other land modes.
 
-![Sampling and map marker settings](../images/scout-1.png)
+The scout stops when either Pony Power or horse satiety reaches **25%**. Under **When the horse needs rest or food**, choose **Stop in place**, **Log out of the game**, or **Travel back to your hearth fire**. **Stop in place** is the default. The scout waits in place while the horse meters load.
 
-## Scout on foot
+## Animals and stopping
 
-- **Explore on foot** reveals the map as your character travels.
-- **Follow the coast on foot** follows the shoreline. Choose the side to keep the shore on.
-- **Follow a compass course** walks in the chosen direction.
+The boat modes offer peace and look for a safe way to retreat when an animal attacks. With auto-logout disabled, **Shallows scout** tries to go around the attack site after combat and rejoin the shore farther along the original course. It stops if it cannot find a safe bypass.
 
-## Routes, samples, and stopping
+Shallows scout can use a protected deep channel past a badger, boar, brown bear, or moose that stays on the bank or in shallow water. If the animal starts combat, the scout offers peace and continues in verified deep water with room between the boat and the shallows. A walrus or another swimming attacker triggers a retreat.
 
-Sample results appear in System chat. **Show sample markers** controls saved markers on both maps. Right-click a sample marker or the walked-path button to clear the samples, scout route, and session trail.
+Click **Stop** or press **Esc** to stop manually and leave your character in the game.
 
-Click **Stop** or press **Escape** to stop manually. Land and ocean scouting have separate auto-logout settings. When enabled, the client requests logout after an automatic stop in that mode. Logout may be unavailable in combat.
+| Modes | Auto-logout on automatic stop |
+| --- | --- |
+| **Scout and take samples** | The character stays in the game after an automatic stop. |
+| **Explore on foot**, **Follow the coast on foot**, **Follow a compass course** | Share one setting across the three modes. It is on by default. |
+| **Shallows scout**, **Explore ocean edge**, **Explore uncharted areas by boat**, **Explore uncharted areas on foot** | Each mode has its own setting. It is off by default. A stop caused by low horse meters follows the selected horse action. |
 
-For taking individual samples, see the [automation guide](scripts.md).
+The server confirms logout. Active combat can prevent it. Check System chat if the client reports that logout was unconfirmed.
+
+## Travel to a point on the map
+
+Right-click a point on the world map. Use **Sail here** aboard a boat or **Walk here** on foot. The route window opens immediately and movement begins once the route is ready. Click **Pause** aboard or **Stop walking** on foot to interrupt planning or movement. For an unexplored destination, the client heads to the reachable edge of known terrain and updates the route as more tiles load. A moving boat shows an estimated arrival time.
+
+After a swimming animal attacks, **Sail here** retreats until combat ends, then tries to continue to the same destination around the attack site. In deep rivers it uses the same bank-animal checks as the shallows scout.
+
+If a planned turn enters the shallows near a bank animal, the boat looks for a detour through the deep channel. While nearby animals block safe passage, the route stays active and waits for a way through.
+
+**Sail here** prefers deep water when plotting a route. It can use shallows when the deep-water detour is too long, the destination is shallow, or the shallows are the only passage. The deepest ocean tiles remain impassable.
+
+At arrival, the **Log out on arrival** checkbox controls whether the client requests logout. If there is no safe detour or the next map area has not loaded after 25 seconds, **Sail here** first looks for a clear route to verified deep water. If attacked during withdrawal or while waiting to log out, the boat offers peace and keeps retreating until combat ends, then requests logout from a safe position. **Walk here** waits for combat to end before requesting logout after this kind of stop.
+
+**Pause** stops the boat and keeps the route window open. You can steer manually, then click **Continue** to replot the route to the same destination from your current position. Pausing cancels logout retries. Close the window to cancel the route.
+
+In the regular expedition panel, **Map squares revealed** shows the area in 100×100 map squares. **Distance in map squares** measures the distance in square widths. Hover over either counter for the value in game tiles. The map shows planned routes in green and recorded trails in red.

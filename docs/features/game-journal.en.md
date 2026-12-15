@@ -9,3 +9,7 @@
 ![Curiosity comparison table](../images/game-journal-curio.png)
 
 ![Skills, prerequisites, and unlocks](../images/game-journal-skills.png)
+
+In the character sheet, open **Lore & Skills** and select **All skills** to open the reference. Select a skill under **Locked skills** to see the remaining steps and their LP cost. Search for **Personal Claim** to find **Yeomanry**.
+
+The **Status** column shows your character's learned, buyable and locked skills. Available skills show **Not enough LP** when you need more points. Drag the bottom-right corner to resize the table.

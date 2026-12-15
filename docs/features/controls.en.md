@@ -117,7 +117,7 @@ The table includes fixed, configurable and contextual controls. A key inside a f
 | Toggle growth and object information | Alt+I | - | Yes |
 | Toggle crop growth information separately | Unassigned | Ctrl+Shift+I | Yes |
 | Toggle tree and bush growth separately | Unassigned | Ctrl+Shift+T | Yes |
-| Toggle tree and bush harvest icons | Menu | Ctrl+Shift+P | No |
+| Toggle tree and bush harvest icons | Ctrl+Shift+P | Ctrl+Shift+P | Yes |
 | Toggle barrel labels | Unassigned | Ctrl+Shift+K | Yes |
 | Toggle display sign labels | Menu | Ctrl+Shift+J | No |
 | Toggle produce sack labels | Menu | Ctrl+Shift+Y | No |

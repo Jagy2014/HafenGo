@@ -2,22 +2,22 @@
 
 ## Animal auto-combat
 
-The setting is named **Combat assistance with animals**. It assists with the
-current fight; it does not choose or engage nearby animals.
-
-The ordinary animal auto-combat is intended to help newer players with simpler encounters, such as ants and bats. During an **existing animal fight**, it automatically uses supported **attacks** from the active deck.
-
-It does **not** engage targets, position your character, or fight other players for you.
+Enable **Auto-combat against animals** under **Combat settings**. During an
+ongoing fight with an animal, it uses attacks, defenses and maneuvers from
+your active combat school.
 
 ![Animal combat interface](../images/combat-ui.jpg)
 
 ## Sword auto-combat
 
 1. In **Character Sheet → Martial Arts & Combat Schools**, add **Chop** and at least one initiative move: **Take Aim** or **Low Blow**. Select a school slot and click **Save**, or **Load** an existing school with the required moves.
-2. Turn on **Auto** in combat or **Combat assistance with animals** in the settings. The same switch controls both ordinary attacks and sword combat.
+2. Turn on **Auto** in combat or **Auto-combat against animals** in the settings.
 3. Start a fight with an animal and equip a sword. Switching from a bow to a sword during the fight also starts this mode when the active deck is ready. At zero initiative it uses the first ready initiative move in the deck, then uses Chop after the server confirms the initiative and the cooldown ends.
 
-If a required move is missing while you hold a sword, the client explains what to add once per fight. The mode does not select a school, equip a weapon, or pick a new opponent for you.
+If the school is missing a move for the sword rotation, the client suggests
+what to add and continues with the available moves.
+Add **Sideswipe** to let the client use a much larger yellow opening
+without spending initiative.
 
 ## Bow shooting
 

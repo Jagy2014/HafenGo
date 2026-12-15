@@ -24,14 +24,15 @@ Choose an attribute and the expected quality. See up to five recipes your charac
 
 Compare base attributes against the median, average, or highest value. Click an attribute chip to include it in the comparison. Use **Food planner** or **Top recipes** on a card to open that tab for the attribute.
 
+Once the target is reached, the cards show every included attribute, its next level, and an example dish from the reference.
+
 ![Base attribute chart and recommendations](../images/cookbook-balance.png)
 
-## Sources and imports
+## Recipe sources
 
-- Select a source above the tabs. **Update list** refreshes a supported catalog, and **Website** opens its page.
+- The default book is HafenGo. It reads the same public recipes as the website and adds your own observations locally. It works offline with the last saved catalogue or the bundled snapshot. **Update list** refreshes the catalogue, and **Website** opens it.
 - Use **All worlds**, **W16**, **W16.2**, or **Untagged** to filter the reference, Food planner, and Top recipes. **Untagged** shows recipes without a recorded world.
-- In **Custom source → Import**, choose a Dafels Cookbook Export v1 or `food-info2.json`. A separately saved Dafels catalog is available as **Dafels JSON**.
-- To share observations, see [Food uploads](integrations.md#food-uploads).
+- Select Kitten Rider in **Integrations** to read its public book. Sending observations requires the separate food-sharing checkbox. Dafels accepts observations through a link for your organization and its book is available on the Dafels website. [Food uploads](integrations.md#food-uploads)
 
 The built-in [Kitten Rider Cookbook](https://cookbook.kittenrider.com/) snapshots are from 5 December 2026. Data is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). HafenGo estimates values at the selected quality.
 

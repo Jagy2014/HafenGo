@@ -17,3 +17,5 @@ Open **Xtensions → Animals and products**.
 ![](../images/xtensions/shear.png){ .xtension-icon }
 
 Stand inside a saved pen and choose **Shear sheep and goats**.
+
+The script prefers shears. If none are available, it uses the highest-quality suitable sharp tool in your hands, inventory, or bags. Equipping a tool from a bag requires free hand space.

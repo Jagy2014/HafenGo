@@ -2,6 +2,40 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.6.0
+
+### Travel and scouting
+
+- **Travel to a point.** Right-click the world map and choose **Sail here** or **Walk here**. For a destination in unexplored territory, the character heads for a reachable edge and updates the route as new terrain appears. When walking around obstacles, the client combines clear tiles into straight legs of up to 16 tiles. Boat trips show an estimated arrival time. Pause sailing and resume from a different position.
+- **Explore uncharted areas.** Scouts can seek out unexplored areas by boat or on foot. Start land frontier exploration on horseback to ride it. The scout monitors the horse’s stamina and hunger. On foot, scouts drink when stamina drops and run when fleeing an animal.
+- **Boat navigation.** Boats prefer deep water and can pass animals on the bank where the river has a deep channel. Water scouts and **Sail here** give visible walruses a 12-tile buffer outside the red danger circle. When attacked, **Sail here** offers peace, tries to escape pursuit, then attempts to resume around the attack site. The shallows scout handles wide reed beds better.
+- **Logout options.** Point-to-point routes can log out on arrival. The shallows scout and frontier exploration modes have separate options to log out on an automatic stop. Stopping manually keeps the character in game.
+- **World map.** Fixed map saves when two client windows explore at the same time. Travel trails are saved per character and world. Scroll to zoom around the cursor while the map continues to follow your character.
+
+### Combat and character
+
+- **Improved animal auto-combat.** The client now activates a suitable maneuver from your active school. It chooses defensive moves based on the number of copies equipped, initiative cost, and openings left after the move. In **Character Sheet → Martial Arts & Combat Schools**, save your unarmed and sword setups in separate slots.
+- **Unarmed school.** Put **Punch** first, then add **Left Hook** and **Haymaker**. For defense, equip **Regain Composure**, **Sidestep**, and **Flex**. Add **Artful Evasion** once learned. Use **Chin Up** as your maneuver.
+- **Sword school.** Equip **Chop** to attack and either **Low Blow** or **Take Aim** to gain initiative. Add **Sideswipe** if learned: it hits yellow openings without spending initiative. Use the same defensive moves as the unarmed school. Choose **Parry** as your sword maneuver, or **Shield Up** if you carry a shield.
+- **Initiative and knockouts.** Both sides’ initiative points appear above the opponent. Combat settings let you choose what to do after a knockout.
+- **Combat school and skills.** Locked combat moves have their own tab, with tooltips listing animals you can learn them from. The skill table shows learned, available, and locked skills and the order of their prerequisites. Right-click the health bar to open the character’s wounds.
+
+### Farming, storage, and study
+
+- **Fields and livestock.** Enable best seeds first and select the whole field once. The client sows the highest-quality seeds in your inventory first, then moves on to the next quality. It skips stacks with too few seeds to plant one tile. The shearing script looks for shears first, then picks the sharpest available cutting tool.
+- **New cupboard search.** The client remembers the contents of cupboards you have opened. Choose **Xtensions → Container search** and enter part of an item name to see the quantity and quality in each cupboard, along with the distance in tiles when its location is known. You can mark matching cupboards with arrows. If you named the house in the Village Journal, the **House** column shows that name, with the floor alongside it when known. By default, the search shows nearby cupboards. Clear **Only nearby** to search all recorded cupboards in this world. Click a result to highlight the cupboard or its house when in view.
+- **Hide processing.** When hanging hides or loading tanning tubs, the character chooses empty frames and tubs and approaches them from the aisle.
+- **Curiosities.** The Study window can refill from character inventory after the study desk has had a chance to fill empty slots. The realm tooltip shows the learning-point bonus from studying curiosities on a single line.
+- **Cookbook.** The HafenGo Cookbook syncs independently of the map. The client syncs recipes with the service on login. To also send food to your Dafels cookbook, enter its separate upload link.
+
+### Interface and saved data
+
+- **Opening a second window in Steam.** Starting HafenGo from Steam now opens the launcher first. Click **Play** to open the first client. For a second client or more, click **Play** again in the same launcher. You can also view client logs and open the HafenGo data folder there.
+- **Character menu.** The personal claim button opens the personal, village, and province boundary switches. Equipment and the character sheet are available beside it. Favorite and recent actions are saved per character.
+- **Data storage.** The client now keeps fewer files in the HafenGo data folder.
+- **When the Haven & Hearth website is unavailable.** As long as the game server is reachable, the client can keep running using bundled resources and its local cache. This helps on the character selection screen and during combat. An image or effect that is missing from your computer may be temporarily unavailable.
+- **Translation.** Russian names for dried and roasted fish fillets now reflect the species. Barrel, demijohn, and cistern contents keep their labels after opening.
+
 ## v1.5.2
 
 - **Share with HafenGo.** If an upload is still off, the client can offer to share surface maps and food observations with HafenGo when you enter W16 or W16.2. Choose either or both and confirm with Share. The invitation includes links to both websites and an option to hide it permanently.

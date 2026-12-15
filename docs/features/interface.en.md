@@ -59,7 +59,7 @@ HafenGo provides compact **widgets** for frequently used windows and information
 
 - **Map:** You can close the map completely. A **Map widget** remains available; click it to reopen the map.
 - **Chat:** When the chat window is closed, a **Chat widget** appears. An indicator on the widget shows unread messages; click it to open the chat. You can optionally enable **automatic chat opening when a new message arrives** in the settings. **System messages do not count** as new chat messages and do not trigger automatic opening.
-- **Study:** A **brain icon** appears when there are free slots in the study window. Click it to open the **compact study window**.
+- **Study:** A **brain icon** appears when there are free slots in the study window. Click it to open the **compact study window**. Enable **Refill study from inventory** to fill spare space after the study desk has refilled. The client checks the item size, available attention, and experience points.
 - **Claim Plan:** Click to open the **village or personal claim plan**.
 - ![](../images/xtensions/quest-help.png){ .xtension-icon } **Quest Journal:** Click to open the quest journal. **Hover** over the widget to see the active quest and its objectives.
 - **Clock:** **Hover** over the clock to see additional world and session information. You can also enable **FPS and server ping indicators** in the settings; they appear **to the right of the clock**.
@@ -146,6 +146,8 @@ Every button of **Additional toolbar 1** (10 buttons) and **Additional toolbar 2
 Move the character portrait and status bars together to the right side if you prefer a mirrored HUD. Surrounding indicators adjust to the new position. Show or hide supported indicators, including food and hunger meters, water and tea, study reminders, FPS/ping, and other utility widgets.
 
 **Character portrait shortcuts:** **Left-click (LMB)** the portrait to open the **Equipment** window. **Right-click (RMB)** the portrait to open the **Character Sheet** window.
+
+Right-click the health bar to open the **Health & Wounds** tab in the character sheet. The health bar tooltip shows this shortcut.
 
 **Water and auto-drink:** Click the **water capacity indicator** to drink water manually. You can also enable **Auto-drink** in **Settings** and choose the fatigue threshold at which the character drinks automatically: **25%, 50%, or 75%**.
 

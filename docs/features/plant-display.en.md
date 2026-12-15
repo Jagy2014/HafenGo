@@ -17,3 +17,11 @@ HafenGo also displays **tree growth stages**, helping you identify how far trees
 ## Hide trees and bushes with no new discoveries (LP)
 
 Enable this option under **Options → Plants and production**. It helps you earn early learning points (LP) from first-time harvests. Once your character has collected every regular resource from a species, its trees and bushes are shown as stumps. Plants stay visible while they have a discovery left.
+
+## Harvest icons
+
+Enable **Show harvest on trees and bushes** under **Options → Plants and production**. Icons above fully grown trees and bushes, including wild ones, show available seeds, fruit, and leaves.
+
+Press **Ctrl+Shift+P** to toggle the icons.
+
+If the client shows a stump in place of a tree or bush, the harvest icon appears above the stump.

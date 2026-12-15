@@ -65,7 +65,7 @@ The client source code is in this repository. Documentation sources are maintain
 
 ## Privacy
 
-**HafenGo does not send your data to third-party services.** It only sends the data required to connect to and play on the official **Haven & Hearth servers**.
+Map uploads and food contributions are optional. When enabled, the client sends the selected data to the configured service. Public services can display contributed data to other players. See the [map integration guide](docs/features/mapping.en.md) and [food uploads guide](docs/features/integrations.en.md#food-uploads).
 
 ## Support development
 

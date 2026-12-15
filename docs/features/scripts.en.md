@@ -58,6 +58,7 @@ Fuel commands load the target. Use **Light with a torch** to ignite it.
 
 ### Butcher animals
 
+- **Shift+right-click** a carcass to run all butchering steps on that carcass.
 ![](../images/xtensions/butcher.png){ .xtension-icon }
 
 - Equip your tools and make room in your inventory. The helper visits reachable carcasses within 20 tiles of your starting position.

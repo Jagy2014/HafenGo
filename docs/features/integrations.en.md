@@ -8,13 +8,17 @@ Open **Options → Integrations** to choose a map service and a destination for 
 2. Click **Check link** to verify the address.
 3. Enable the channels you want and click **Save**. You can inspect another service's settings and return to your original service before saving.
 
-### HafenGo
+### HafenGo public map
 
 Click **Get key** to fill in the upload link for the current world, or paste a link you already have. **Upload terrain while exploring** sends terrain along with observed natural resources, Thingwalls, provinces, quest givers, and personal and village claim boundaries.
 
 **Upload explored map** sends saved terrain and available layers to the HafenGo address in the link field. This button also works with automatic uploads switched off.
 
 <!-- Screenshot: integrations-hafengo - HafenGo map settings with a blank or example upload link. -->
+
+### HafenGo private map
+
+Select **HafenGo private map** and use **Site** to open your account and get an upload link. Paste the link into the client and click **Upload to private map**. Private map uploads are manual. **Save** remembers your selection and turns off automatic map uploads for the current world.
 
 ### Dafels, Kami, and custom mappers
 
@@ -30,7 +34,7 @@ See the [map guide](mapping.md) for supported protocols, one-time uploads, and m
 
 | Destination | Setup |
 | --- | --- |
-| **HafenGo** | Select **HafenGo** under Map and leave **Use a different cookbook** off. Map and food use the same key. Player observations are stored by world. |
+| **HafenGo** | Choose a HafenGo map and leave **Use a different cookbook** off. Food uploads use the public map key. Player observations are stored by world. |
 | **Dafels on the same server** | Leave **Use a different cookbook** off. The client uses the **Mapper** link from the map settings. The key needs **Upload** permission. |
 | **Dafels separate from the map** | Enable **Use a different cookbook**, select **Dafels**, and paste the **Cookbook** or **Mapper** URL with **Upload** permission. |
 | **Kitten Rider** | Enable **Use a different cookbook** and select **LostJustice (Kitten Rider)**. The client obtains a key automatically. Kitten Rider can already be the default when you select Kami or a standard MapV4 service. |
