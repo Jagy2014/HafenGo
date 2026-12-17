@@ -48,6 +48,8 @@ Fuel commands load the target. Use **Light with a torch** to ignite it.
 
 ![](../images/xtensions/leathercollect.png){ .xtension-icon } Collects finished leather from tanning tubs. **Shift-click** to load dried hides.
 
+Drying frames and tanning tubs are recorded within 20 tiles of the starting position. Each visit uses the nearest eligible object from that list.
+
 ### Fill cheese trays
 
 ![](../images/xtensions/cheesetrayfiller.png){ .xtension-icon } Open empty trays and have at least four pieces of the same curd. Filling stops if a different curd reaches the cursor.

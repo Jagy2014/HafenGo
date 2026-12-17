@@ -19,3 +19,9 @@ Open the map window and press **Open map in a separate window** in its row of bu
 The picture of the separate map is drawn by the game and copied into the window, so a very large window costs more on weak graphics cards. If the game slows down, make the window smaller.
 
 [Back to features](../index.md#features)
+
+## Aligning the W16.2 map archive
+
+With a local W16.2 map archive installed, the client can align a new segment by matching coastlines. Place the `w16.2-layer-data` folder containing `tiles/0` beside `hafen.jar` and use the archive layer button in the map window. Automatic alignment requires four distinct, recognizable stretches of shore. As you explore more coastline, the client retries and updates the map in place.
+
+Alignment positions the background image. The client joins explored map segments separately when it sees game grids from both segments in the same area.

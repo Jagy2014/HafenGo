@@ -215,9 +215,9 @@ Left-click **Cave layers** to toggle the overlay. The first activation opens lev
 
 ### Compact interface
 
-Press **Alt+Space** to toggle compact UI. During combat, the client can automatically hide nonessential windows and toolbars to keep the action visible. The shortcut also works outside combat. The map displays the shortcut for restoring the panels. The compact map keeps marker icons visible and hides their names. Drag its top-right corner to resize it.
+Press **Alt+Space** to toggle compact UI. The shortcut also works outside combat. The map displays the shortcut for restoring the panels. The compact map keeps marker icons visible and hides their names. Drag its top-right corner to resize it.
 
-To turn off automatic hiding, enable **Keep interface visible in combat** under **Options → Combat settings**.
+When combat starts, the day/night clock gives way to the combat display. Open windows, toolbars and the map keep their layout.
 
 **Compact UI:**
 

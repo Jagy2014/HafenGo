@@ -18,7 +18,7 @@ Click **Get key** to fill in the upload link for the current world, or paste a l
 
 ### HafenGo private map
 
-Select **HafenGo private map** and use **Site** to open your account and get an upload link. Paste the link into the client and click **Upload to private map**. Private map uploads are manual. **Save** remembers your selection and turns off automatic map uploads for the current world.
+Select **HafenGo private map** and use **Site** to open your account and get an upload link. Paste the link, enable **Upload terrain to the private map** and click **Save**. If public uploads are also enabled for this world, terrain goes to both maps. Use **Upload to private map** to send previously explored tiles.
 
 ### Dafels, Kami, and custom mappers
 
@@ -32,15 +32,11 @@ See the [map guide](mapping.md) for supported protocols, one-time uploads, and m
 
 ## Food uploads { #food-uploads }
 
-| Destination | Setup |
-| --- | --- |
-| **HafenGo** | Choose a HafenGo map and leave **Use a different cookbook** off. Food uploads use the public map key. Player observations are stored by world. |
-| **Dafels on the same server** | Leave **Use a different cookbook** off. The client uses the **Mapper** link from the map settings. The key needs **Upload** permission. |
-| **Dafels separate from the map** | Enable **Use a different cookbook**, select **Dafels**, and paste the **Cookbook** or **Mapper** URL with **Upload** permission. |
-| **Kitten Rider** | Enable **Use a different cookbook** and select **LostJustice (Kitten Rider)**. The client obtains a key automatically. Kitten Rider can already be the default when you select Kami or a standard MapV4 service. |
+Enable **Update cookbook** to contribute to the public HafenGo catalogue. To send a copy, enable **Also send recipes to** and select a destination.
 
-Check the destination, enable **Send food data to Cookbook**, and click **Save**. The client contributes to one cookbook at a time. Hover over a food item until its full tooltip shows quality and food stats to submit an observation.
+- **Private village.hafengo.com** prefills the cookbook key from your private map settings. If the field is empty, paste a village key or a full upload link. You can also enter a separate key for the cookbook.
+- **Private hnhmap.xyz** uses a separate **Cookbook** or **Mapper** link with **Upload** permission.
 
-<!-- Screenshot: integrations-cookbook - separate Dafels cookbook settings with a blank or example link. -->
+Click **Save**. Connecting a village sends saved observations for the current world, then sends new observations as you play. Public and Dafels uploads send new observations on the next login.
 
-Open the [Cookbook](cookbook.md) to browse recipes, plan meals, or import a catalogue. The recipe source in that window is independent of the upload destination.
+In **Settings → Integrations → Village plan**, enable **Send village plan**, enter the village upload key and choose a saved village plan by name. While the character is in the game, the client checks for changes every minute and shares the selected plan with qualities from visible layers. The journal can stay closed and terrain uploads can stay off. Clear the checkbox and click **Save** to stop updates.

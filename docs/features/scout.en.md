@@ -6,18 +6,18 @@
 
 | Mode | When to use it | How the boat travels |
 | --- | --- | --- |
-| **Scout and take samples** | To measure water or clay quality or collect mussels. | Follows the shore and stops at the chosen interval. |
-| **Shallows scout** | To uncover riverbanks, bays, and channels. | Follows the shore, steers around obstacles, and keeps moving without sampling stops. |
-| **Explore ocean edge** | To follow a boundary between depths. | **Near the high seas edge** follows the navigable side of the high seas boundary. **Near the deep ocean edge** stays on the deep-water side of the coastal shallows. Start near the boundary you chose. |
+| **Collect samples by boat** | To measure water or clay quality or collect mussels. | Follows the shore and stops at the chosen interval. |
+| **Scout along an edge by boat** | To follow a shoreline or a change in water depth. | **Along the shore** follows the bank. **Along the shallows** follows coastal shallows past river mouths when started at sea. When started in a river, it follows the channel. **Along the deep ocean** follows the coastal shallows from the deep ocean side, passing river mouths. **Along the high seas** follows the navigable side of the high seas boundary. Start near the chosen edge. The window remembers your selection. |
 | **Explore uncharted areas by boat** | To uncover black areas of the map, including those away from shore. | Finds the nearest reachable edge of explored water on the saved map and replans as it reveals new tiles. It excludes the deepest ocean tiles. |
 
-All boat scouting modes and **Sail here** leave a 12-tile buffer outside each visible walrus’s red danger circle. If a walrus moves close, the boat looks for a way out that keeps its distance from the others.
+In both ocean edge modes, a boat that loses the edge searches for a deep-water route back to the selected boundary. If terrain is still loading or the search reaches its distance limit, the scout waits and retries. Losing the edge triggers automatic logout only after the search exhausts the reachable passages.
+
+Scouts and travel-to-point routes allow 6 extra tiles outside the red danger circle. Boat routes allow 14 tiles for walruses and narwhals. If a walrus moves close, the boat looks for a way out that keeps its distance from the others.
 
 Use **Edge on the right** to keep the shore or depth boundary on the right as you travel. Clear the checkbox to keep it on the left.
 
-Shallows scout can move offshore to go around a wide reed bed in open water, then rejoin the shore farther along its course. If the boat returns to the same obstruction, the scout looks for a different place to rejoin the shore.
+In **Along the shore** mode, the boat can move offshore to go around a wide reed bed in open water, then rejoin the shore farther along its course. If the boat returns to the same obstruction, the scout looks for a different place to rejoin the shore.
 
-![Choosing the ocean boundary and which side to keep it on](../images/scout-2.png)
 
 ### Take samples
 
@@ -31,12 +31,15 @@ Results appear in System chat. **Show sample markers** controls visibility of sa
 
 ## Scout on land
 
+Open **Explore on foot** and choose a route. The window remembers your last selection.
+
 | Mode | How it chooses the route |
 | --- | --- |
-| **Explore on foot** | Chooses the next area based on the terrain around your character. The scout can turn and travel through familiar ground as it explores. |
-| **Explore uncharted areas on foot** | Uses the saved map to find the nearest reachable black area, then looks for the next edge as it reveals tiles. Use it when reaching unexplored ground requires a walk through mapped territory first. |
-| **Follow the coast on foot** | Follows the shoreline from land. Start near the shore and choose the side with **Edge on the right**. |
-| **Follow a compass course** | Travels north, east, south, or west. The scout goes around obstacles and tries to return to the chosen course. |
+| **Free exploration** | Chooses the next area based on the terrain around your character. The scout can turn and travel through familiar ground as it explores. |
+| **Along the shore** | Follows the shoreline from land. Start near the shore and choose the side with **Edge on the right**. |
+| **By compass** | Travels north, east, south, or west. The scout goes around obstacles and tries to return to the chosen course. |
+
+The separate **Explore uncharted areas on foot** mode uses the saved map to reach the nearest accessible black area, then looks for the next one.
 
 On foot, the scout pauses for a drink from an available vessel when stamina falls. It uses the threshold in the auto-drink settings, or 50% when that setting is **Off**. When retreating from an attacking animal, it switches to running if available and restores the previous speed when it stops.
 
@@ -48,23 +51,23 @@ The scout stops when either Pony Power or horse satiety reaches **25%**. Under *
 
 ## Animals and stopping
 
-The boat modes offer peace and look for a safe way to retreat when an animal attacks. With auto-logout disabled, **Shallows scout** tries to go around the attack site after combat and rejoin the shore farther along the original course. It stops if it cannot find a safe bypass.
+The boat modes offer peace and look for a safe way to retreat when an animal attacks. With auto-logout disabled, the boat in **Along the shore** mode tries to go around the attack site after combat and rejoin the shore farther along the original course. It stops if it cannot find a safe bypass.
 
-Shallows scout can use a protected deep channel past a badger, boar, brown bear, or moose that stays on the bank or in shallow water. If the animal starts combat, the scout offers peace and continues in verified deep water with room between the boat and the shallows. A walrus or another swimming attacker triggers a retreat.
+In **Along the shore** mode, the boat can use a protected deep channel past a badger, boar, brown bear, or moose that stays on the bank or in shallow water. If the animal starts combat, the scout offers peace and continues in verified deep water with room between the boat and the shallows. A walrus or another swimming attacker triggers a retreat.
 
 Click **Stop** or press **Esc** to stop manually and leave your character in the game.
 
 | Modes | Auto-logout on automatic stop |
 | --- | --- |
-| **Scout and take samples** | The character stays in the game after an automatic stop. |
-| **Explore on foot**, **Follow the coast on foot**, **Follow a compass course** | Share one setting across the three modes. It is on by default. |
-| **Shallows scout**, **Explore ocean edge**, **Explore uncharted areas by boat**, **Explore uncharted areas on foot** | Each mode has its own setting. It is off by default. A stop caused by low horse meters follows the selected horse action. |
+| **Collect samples by boat** | The character stays in the game after an automatic stop. |
+| **Explore on foot** | Shares one setting across the three modes. It is on by default. |
+| **Scout along an edge by boat**, **Explore uncharted areas by boat**, **Explore uncharted areas on foot** | Each mode has its own setting. It is off by default. A stop caused by low horse meters follows the selected horse action. |
 
 The server confirms logout. Active combat can prevent it. Check System chat if the client reports that logout was unconfirmed.
 
 ## Travel to a point on the map
 
-Right-click a point on the world map. Use **Sail here** aboard a boat or **Walk here** on foot. The route window opens immediately and movement begins once the route is ready. Click **Pause** aboard or **Stop walking** on foot to interrupt planning or movement. For an unexplored destination, the client heads to the reachable edge of known terrain and updates the route as more tiles load. A moving boat shows an estimated arrival time.
+Right-click a point on the world map. Use **Sail here** aboard a boat or **Walk here** on foot. The route window opens immediately and movement begins once the route is ready. Click **Pause** aboard or **Stop walking** on foot to interrupt planning or movement. For an unexplored destination, the client heads to the reachable edge of known terrain and updates the route as more tiles load. Both modes estimate the time to the destination from your speed and the remaining route. For an unexplored destination, the estimate covers the route to the edge of known terrain.
 
 After a swimming animal attacks, **Sail here** retreats until combat ends, then tries to continue to the same destination around the attack site. In deep rivers it uses the same bank-animal checks as the shallows scout.
 

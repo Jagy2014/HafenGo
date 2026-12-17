@@ -73,7 +73,7 @@ shows its own contents. The tooltip lists quantities and average quality by arro
 
 ## Compact interface
 
-The compact combat interface temporarily hides nonessential windows and widgets so you can focus on the fight. Press **Alt+Space** to toggle compact UI, including outside combat.
+Entering combat keeps the current layout and hides the day/night clock while the combat display is active. Press **Alt+Space** to toggle compact UI, including outside combat.
 
 ![The full interface before the fight](../images/combat-before.png)
 

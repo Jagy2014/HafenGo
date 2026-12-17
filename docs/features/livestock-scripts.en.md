@@ -16,6 +16,10 @@ Open **Xtensions → Animals and products**.
 
 ![](../images/xtensions/shear.png){ .xtension-icon }
 
-Stand inside a saved pen and choose **Shear sheep and goats**.
+Stand in the pen and **Shift + right-click** a live domestic sheep or goat to shear all sheep and goats with wool in that pen. If the pen is new, select its boundaries. You can also choose **Shear sheep and goats**.
 
 The script prefers shears. If none are available, it uses the highest-quality suitable sharp tool in your hands, inventory, or bags. Equipping a tool from a bag requires free hand space.
+
+## Feed and water
+
+Above a chicken coop or rabbit hutch, a crossed-out wheat ear means the feed has run out. A crossed-out blue drop means the water has run out. Both icons appear if both supplies are empty. The same wheat icon marks an empty livestock trough. Each icon disappears when its supply is replenished.

@@ -87,3 +87,7 @@ The mouse wheel over a stockpile still deposits or takes **one item at a time**.
 ### Automatic item stacking
 
 **Options → General → Automatic item stacking** controls the game’s own stacking toggle at login and when changed. **Stack** in the inventory header combines items once.
+
+### Barter stands
+
+Open **Barter stands** in container search. Opening a trading stand records its offers. A blank search lists offers from all stands visited in the current world. Search by item name or item note. Each row shows the price per purchase, any minimum payment quality, and the last observed stock. Click an offer to locate the stand on the map. Opening the stand again refreshes its offers.
