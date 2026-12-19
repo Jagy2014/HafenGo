@@ -2,6 +2,17 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.6.5
+
+- **Travel.** Alt + right-click (Option + right-click on Mac) on ground or water to choose Walk here or Sail here. Add another destination while sailing to queue the next leg. Nearby walking routes use live terrain to find a way around obstacles.
+- **Scouts.** Pause a boat scout to steer manually while the red trail keeps recording. Stop ends the recording. A looping scout tries a wider detour through deep water before rejoining the edge ahead. The shallows scout and Sail here can pass bank animals, including adders, through a deep channel.
+- **W16.2 map.** Grid coordinates start at the Ring of Brodgar. Right-click the centering button to find the Ring. The coordinate grid can be toggled in map settings.
+- **Barter stand search.** Open a stand to record its goods, prices and location in Container Search. Walk to a selected stand and use the arrow above it to pick it out at a crowded market.
+- **Cookbook.** The Seen tab records food separately for each character and world when you open a cupboard. Meat dishes show their full names.
+- **Journal and village.** Curiosities, skills, buildings and vehicles update from HafenGo at login and remain available from the local cache. Map uploads can go to both public and private HafenGo maps. Choose your village plan and recipe destination independently.
+- **Farming.** Field harvesting stores beet leaves in leaf stockpiles. Drying frames and tanning tubs are recorded at the start of their respective runs. Smoke sheds have timers, and chicken coops and rabbit hutches show missing feed or water.
+- **Interface.** Show movement speed below FPS and ping. The regular interface stays visible during combat. Use Alt + Space to switch to mini mode. The water meter counts spring water in a filled glass jug.
+
 ## v1.6.0
 
 ### Travel and scouting
