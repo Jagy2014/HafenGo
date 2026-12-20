@@ -2,6 +2,14 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.6.6
+
+- Separate Steam statistics. Both primary and additional Steam windows identify as HafenGo-Steam. Standalone launches identify as HafenGo.
+- Market tour. Visit barter stands and refresh their offers in search. The client recognizes the known market plaza and lets you select an area at other markets.
+- Walk here is available on horseback. The minimap terrain now recovers after a failed road trip.
+- A new script splits wood blocks in your backpack into branches.
+- Open credos directly from the quest journal. Russian names for quest items and rocks now match their inventory names.
+
 ## v1.6.5
 
 - **Travel.** Alt + right-click (Option + right-click on Mac) on ground or water to choose Walk here or Sail here. Add another destination while sailing to queue the next leg. Nearby walking routes use live terrain to find a way around obstacles.
