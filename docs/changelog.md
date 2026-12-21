@@ -2,6 +2,16 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.0
+
+HafenGo now includes the Controlled Solstice update from the official Haven & Hearth client.
+
+- Inventory sorting. Shift + right-click an empty slot in your backpack or cupboard to sort by quality or by type. Sorting by type also orders items by quality within each type. Existing stacks stay together.
+- Vessel contents in transport. Hover over a barrel or demijohn in a knarr’s cargo hold or in a wagon to see its contents, quantity and quality.
+- Game news in Russian. When HafenGo Wiki publishes a Russian translation of a game update, the character selection screen shows a link to the article.
+- Login screen. World status appears in the upper-right corner. An outage notice and Loftar’s comment appear below “Loading…” only when the selected world is unavailable. Connection errors have a contrasting background, and the gold login button reads “Войти” in Russian.
+- Closing the client. Fixed a false “ui thread failed to terminate” warning during normal shutdown.
+
 ## v1.6.7
 
 - The login screen shows each world's status. When a world is down, its status and the operator's comment update while you wait.
