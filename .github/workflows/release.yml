@@ -93,3 +93,25 @@ jobs:
           if [ "$PUBLISH" = "true" ]; then
               gh release edit "$RELEASE_TAG" --draft=false --latest
           fi
+  announce:
+    name: Discord changelog (${{ matrix.language }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { language: en, webhook: DISCORD_WEBHOOK_URL }
+          - { language: ru, webhook: DISCORD_WEBHOOK_URL_RU }
+    needs: release
+    if: inputs.publish
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send the published changelog to Discord
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+          LANGUAGE: ${{ matrix.language }}
+          DISCORD_WEBHOOK_URL: ${{ secrets[matrix.webhook] }}
+        run: |
+          set -o pipefail
+          gh release view "$RELEASE_TAG" --json isDraft,tagName,url,body | node tools/announce_release.mjs "$LANGUAGE"
