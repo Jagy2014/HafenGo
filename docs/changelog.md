@@ -2,6 +2,14 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.6.7
+
+- The login screen shows each world's status. When a world is down, its status and the operator's comment update while you wait.
+- Choose separate circle and ground tile colors for mining supports, beehives, troughs and mound beds. Each color has its own reset button.
+- The building journal lets you forget several numbered structures at once, including their timers and quality records.
+- Inspect a built structure's materials with the magnifier in the building design menu.
+- The Steam launcher uses the HafenGo icon in the macOS Dock.
+
 ## v1.6.6
 
 - Separate Steam statistics. Both primary and additional Steam windows identify as HafenGo-Steam. Standalone launches identify as HafenGo.
