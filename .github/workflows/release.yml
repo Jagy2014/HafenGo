@@ -33,66 +33,22 @@ jobs:
           gh release view "$RELEASE_TAG" --json isDraft --jq '.isDraft' | grep -Fx true
           gh release download "$RELEASE_TAG" --dir client --pattern hearthborn-client.zip --pattern hearthborn-release.properties
           python tools/verify_client_release.py client "$RELEASE_TAG"
-  launchers:
-    needs: verify
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { os: windows-latest, name: windows-x86_64 }
-          - { os: ubuntu-latest, name: linux-x86_64 }
-          - { os: macos-26, name: macos-aarch64 }
-          - { os: macos-15-intel, name: macos-x86_64 }
-    runs-on: ${{ matrix.os }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v5
-        with:
-          distribution: temurin
-          java-version: '22'
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Build HafenGo Launcher
-        shell: bash
-        run: python tools/build_launcher.py --repository Jagy2014/HafenGo --native --output launcher-out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: launcher-${{ matrix.name }}
-          path: launcher-out/hearthborn-launcher-${{ matrix.name }}.zip
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        if: matrix.name == 'linux-x86_64'
-        with:
-          name: launcher-update-jar
-          path: launcher-out/hearthborn-launcher.jar
-          if-no-files-found: error
   release:
-    needs: launchers
+    needs: verify
+    if: inputs.publish && inputs.tag == 'v1.7.0'
     permissions:
       contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          path: launchers
-          merge-multiple: true
-      - name: Recheck the draft and attach launchers
+      - name: Validate staged launchers and publish
         env:
           GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ inputs.tag }}
-          PUBLISH: ${{ inputs.publish }}
         run: |
-          gh release view "$RELEASE_TAG" --json isDraft --jq '.isDraft' | grep -Fx true
-          gh release download "$RELEASE_TAG" --dir client --pattern hearthborn-client.zip --pattern hearthborn-release.properties
-          python tools/verify_client_release.py client "$RELEASE_TAG"
-          python tools/package_launcher_update.py launchers/hearthborn-launcher.jar "$RELEASE_TAG"
-          gh release upload "$RELEASE_TAG" launchers/hearthborn-launcher-*.zip \
-            launchers/hearthborn-launcher.jar launchers/hearthborn-launcher-update.properties --clobber
-          if [ "$PUBLISH" = "true" ]; then
-              gh release edit "$RELEASE_TAG" --draft=false --latest
-          fi
+          gh release download v1.7.0 --dir launchers --pattern 'hearthborn-launcher*'
+          cd launchers
+          sha256sum --check ../.github/launchers-v1.7.0.sha256
+          gh release edit v1.7.0 --draft=false --latest
   announce:
     name: Discord changelog (${{ matrix.language }})
     strategy:
