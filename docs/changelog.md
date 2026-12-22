@@ -4,6 +4,7 @@ All notable changes to **HafenGo** are listed here, newest first.
 
 ## v1.7.1
 
+- Hand equipment. Choose a one-handed sword or a round shield in the hand equipment menu to equip both when available. The client also recognizes more weapons, including slings, daggers and throwing axes.
 - Fixed text rendering for Windows players. Item quality and stack counts, equipment bonuses and character stats now render at the window’s display scale.
 - Strengthened the black outline on barrel and furnace labels. Furnace numbers, quality and countdowns now use the same font size. On shields and other armor more than one slot tall, protection values now appear at the bottom left of the item.
 - The Drink action and auto-drink now respect **Drink grape juice first**. When enabled, the client prefers juice and can refill from a barrel, winepress or bucket. When disabled, the client drinks water or tea and refills with water only. Only empty vessels are filled. A separate setting stops juice drinking at full stamina.
