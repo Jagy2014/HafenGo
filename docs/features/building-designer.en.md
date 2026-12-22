@@ -6,9 +6,13 @@
 
 ![Windmill preview with quantities for each material](../images/building-designer-windmill.png)
 
+To match an existing windmill, select **Xtensions → Show Material Slots** and click the windmill. **Building Designer** opens with its materials. The windmill shown here uses 180 diorite for the walls and 120 malachite for the corners.
+
+![Windmill with diorite walls and malachite corners in the designer and in the game world](../images/building-designer-windmill-preview.png)
+
 ![Stone Mansion in the designer beside the finished structure](../images/building-designer-stone-mansion.png)
 
-![](../images/xtensions/material-slots.png){ .xtension-icon } **Show material slots** opens an inspector for the model’s material slots.
+![](../images/xtensions/material-slots.png){ .xtension-icon } **Show material slots** lets you pick an object in the world. Supported structures open in **Building Designer** with their original materials. For other models, the inspector shows which parts use each material slot.
 
 <details markdown="1">
 <summary>Material plan for a Chicken Coop</summary>
