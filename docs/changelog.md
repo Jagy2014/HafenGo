@@ -2,6 +2,18 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.2
+
+- **Auto-drink.** Grape juice drinking stops at full stamina even when the Destroy cursor remains active after breaking a boulder. If drinking interrupted mining, the client resumes on the selected tile or area.
+- **Harvesting.** Harvesting resumes after a drink, both in the field script and when selecting an area with the native right-click action. If the server misses the drink command, the script retries using a vessel.
+- **Field management.** You can delete empty and configured fields. Deleting a configured field asks for confirmation. The client warns if the selected plot duplicates another field or shares any of its tiles. Neighboring fields can still meet at their edges.
+- **Foot scout.** The scout remembers which side it chose and keeps following a fence or ledge to look for an opening, even beyond 32 tiles.
+- **Cliffs.** A narrow highlight marks cliff edges, and assisted pursuit stops at the edge. You can turn the highlight off in graphics settings.
+- **Wrecking ball.** The placement preview for a carried wrecking ball starts rotated by 180°. Collision outlines show the ball and nearby fences. If the preview overlaps a fence, the client tries to shift it clear.
+- **Map.** Fixed a case where the destination map stayed black after traveling via a Thingwall.
+- **Tooltips.** Building tooltips show the name and quality. Hold Shift to see materials and the building designer shortcut: Option + left-click on macOS, Alt + left-click on Windows and Linux. The *Drink, and be Merry* buff now has a Russian translation and a correctly sized title.
+- **Inventory.** Egg hatching progress now appears in the lower corner of the slot.
+
 ## v1.7.1
 
 - Hand equipment. Choose a one-handed sword or a round shield in the hand equipment menu to equip both when available. The client also recognizes more weapons, including slings, daggers and throwing axes.
