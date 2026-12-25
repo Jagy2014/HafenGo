@@ -2,6 +2,16 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.3
+
+- **Reworked the building designer.** Use the arrows to browse structures and saved designs, try random material combinations, and save your favorites under **My designs**. The magnifying glass picks up materials from a finished structure, including another player’s. Choose **Apply to all of this type** and every structure of the selected type will appear in that design for your character until you choose **Restore original appearance**.
+- **Palisades and brick walls.** The designer lets you choose bark and wood separately for palisades, and brick and foundation stone separately for brick walls. The game ignores these choices when building a fence. Use **Apply to all of this type** to change how the fences look to you.
+- **Fish butchering.** Shift-click the script to butcher fish from your inventory and creel, then sort fillets and roe into nearby cupboards with matching icons. Your character follows the aisles and can open a neighboring cupboard to reach one in a corner.
+- **Cellar digging.** When your inventory fills up, your character unloads stones into a stockpile away from the digging spot. If a boulder is still on the ground, your character returns to it and resumes chipping.
+- **Auto-drink while destroying objects.** If fatigue interrupts the Destroy action, your character resumes destroying the same object after drinking automatically.
+- **Recipe search by item.** Recipes that require the exact material appear first, followed by recipes that accept any material in its category. Opening a recipe keeps the results in order. Closing the window clears the ingredient filter.
+- **Minimap.** Hovering over a paved tile shows its surface tooltip again.
+
 ## v1.7.2
 
 - **Auto-drink.** Grape juice drinking stops at full stamina even when the Destroy cursor remains active after breaking a boulder. If drinking interrupted mining, the client resumes on the selected tile or area.
