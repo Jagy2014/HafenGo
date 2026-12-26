@@ -2,6 +2,12 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.4
+
+- Moving with object radii visible is smoother. Loading distant terrain no longer rebuilds stationary rings, and ground shading updates by map grid.
+- The deep-ocean scout can sail past a boar or another land animal on the bank while the boat is in deep water.
+- The Game Journal lists trees, felled logs, boards and wood blocks, with timber yields by tool and links between plants and their biomes. The bush, rock and biome catalogs have also been expanded.
+
 ## v1.7.3
 
 - **Reworked the building designer.** Use the arrows to browse structures and saved designs, try random material combinations, and save your favorites under **My designs**. The magnifying glass picks up materials from a finished structure, including another player’s. Choose **Apply to all of this type** and every structure of the selected type will appear in that design for your character until you choose **Restore original appearance**.
