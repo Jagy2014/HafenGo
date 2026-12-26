@@ -2,6 +2,11 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.5
+
+- Fixed a crash on macOS Retina displays when the changelog opened at startup. Long documents now render in visible strips as you scroll.
+- Custom mapper now accepts HTTP and HTTPS links to self-hosted map servers. Pasting a link with a /client/ path or an upload key keeps the custom provider selected, including after saving and reopening settings.
+
 ## v1.7.4
 
 - Moving with object radii visible is smoother. Loading distant terrain no longer rebuilds stationary rings, and ground shading updates by map grid.
