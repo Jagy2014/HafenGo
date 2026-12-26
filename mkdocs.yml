@@ -46,6 +46,7 @@ plugins:
             Home: Главная
             Interface & controls: Интерфейс и управление
             Customizable interface: Настраиваемый интерфейс
+            Trees and timber: Деревья и древесина
             Game Journal: Игровой журнал
             Trees and bushes: Деревья и кусты
             Keyboard shortcuts and item transfers: Клавиши и перенос предметов
@@ -90,6 +91,7 @@ nav:
   - Interface & controls:
       - Customizable interface: features/interface.md
       - Game Journal: features/game-journal.md
+      - Trees and timber: features/timber.md
       - Trees and bushes: features/plant-display.md
       - Keyboard shortcuts and item transfers: features/controls.md
       - Action Search: features/action-search.md
