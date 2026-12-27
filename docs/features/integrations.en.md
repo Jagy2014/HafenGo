@@ -40,3 +40,7 @@ Enable **Update cookbook** to contribute to the public HafenGo catalogue. To sen
 Click **Save**. Connecting a village sends saved observations for the current world, then sends new observations as you play. Public and Dafels uploads send new observations on the next login.
 
 In **Settings → Integrations → Village plan**, enable **Send village plan**, enter the village upload key and choose a saved village plan by name. While the character is in the game, the client checks for changes every minute and shares the selected plan with qualities from visible layers. The journal can stay closed and terrain uploads can stay off. Clear the checkbox and click **Save** to stop updates.
+
+## Local map
+
+Select **Open local map** in the map section. The browser shows the saved segments and markers for the current world. Choose a segment on the left. Search at the top finds markers across all segments. The round buttons on the left center on the Ring of Brodgar and toggle the grid, natural resources, Thingwalls, quest givers, personal and village claims, provinces and marker names. A gold dot marks an enabled layer. The map initially centers on your character when their position is known. Hover over a point to see its name. **Find me** switches to your character’s segment and centers the red position marker. Drag to pan and use the mouse wheel or the zoom buttons to change scale. Reload the page to see newly explored terrain and markers. The viewer is available on this computer while the character is logged in.

@@ -2,6 +2,12 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.8.0
+
+- Open your explored world in a browser with Open local map. It reads terrain and markers saved by the client and works without Docker, an upload or a map account.
+- Search saved markers across areas. The map opens at your character when their position is known. Use Find me to return, or jump to the Ring of Brodgar on an aligned map. Mouse-wheel zoom is smoother on macOS.
+- Toggle the grid, natural resources, Thingwalls, quest givers, personal and village claims, provinces and marker names. Saved objects use their map icons, and personal flags keep their colors.
+
 ## v1.7.9
 
 - Use Send map to upload previously explored surface terrain to a custom MapV4 server. The server requests the tiles it still needs. The completion message also counts tiles that could not be placed without a full neighborhood.
