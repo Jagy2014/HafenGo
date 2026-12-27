@@ -2,6 +2,12 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.9
+
+- Use Send map to upload previously explored surface terrain to a custom MapV4 server. The server requests the tiles it still needs. The completion message also counts tiles that could not be placed without a full neighborhood.
+- Automatic and manual map uploads skip the character creation room.
+- The village plan now has its own Save button in integration settings.
+
 ## v1.7.8
 
 - Map upload errors now show the HTTP status, request method and operation (for example, HTTP 403 · POST /gridUpdate). You can share a screenshot without revealing your personal upload link.
