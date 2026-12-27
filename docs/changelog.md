@@ -2,6 +2,15 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.6
+
+- The construction material plan groups wood, stone and metal by type. Inventory deliveries are counted automatically. Use Account to set the total for a material or record an unknown type. Completed groups collapse and can be reopened for corrections.
+- Crop-stage labels align to screen pixels as the camera moves. Barrel and furnace labels are more compact.
+- Approaching within 15 tiles dismisses the pointer for a new wrecking ball. Numbered wrecking balls no longer trigger the pointer.
+- Surface map uploads now handle bullgrass and volcanic terrain next to known surface tiles.
+- Russian gem tooltips use shorter names and distinguish the chance of opening another slot from the attribute bonus. Star Shard tooltips explain how to apply a shard and its one-use limit per item.
+- The changelog at login shows the latest release. Opening it from the menu shows the full history.
+
 ## v1.7.5
 
 - Fixed a crash on macOS Retina displays when the changelog opened at startup. Long documents now render in visible strips as you scroll.
