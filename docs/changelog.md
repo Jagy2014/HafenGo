@@ -2,6 +2,12 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.8
+
+- Map upload errors now show the HTTP status, request method and operation (for example, HTTP 403 · POST /gridUpdate). You can share a screenshot without revealing your personal upload link.
+- Map and cookbook settings now have separate Save buttons. Custom mapper links can be pasted with a leading list dash, and connection messages identify the map server without assuming it is Hearthworld.
+- Fixed modifier keys getting stuck when switching away from the game, including Alt after Alt+Tab on Windows.
+
 ## v1.7.7
 
 - Custom mapper now accepts HTTP upload links for self-hosted private maps. The link stays selected after you save and reopen the settings.
