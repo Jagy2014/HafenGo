@@ -2,6 +2,13 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.8.1
+
+- Local map: open your map in a browser from Settings > Local map. Import a .hmap file or export map data as .hmap, the current segment as PNG, or all saved tiles as a ZIP.
+- Construction materials: materials outside the plan appear under Unknown type. The amount suggested when recording a material takes this remainder into account.
+- Kitchen ovens receive a number after lighting. The timer list shows that number even when the oven window is closed.
+- The option to refill curiosities from inventory is available in both the character sheet and the separate study report.
+
 ## v1.8.0
 
 - Open your explored world in a browser with Open local map. It reads terrain and markers saved by the client and works without Docker, an upload or a map account.
