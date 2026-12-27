@@ -2,6 +2,11 @@
 
 All notable changes to **HafenGo** are listed here, newest first.
 
+## v1.7.7
+
+- Custom mapper now accepts HTTP upload links for self-hosted private maps. The link stays selected after you save and reopen the settings.
+- Walk here now plans a route around loaded fences and palisades when you select a distant destination on the map.
+
 ## v1.7.6
 
 - The construction material plan groups wood, stone and metal by type. Inventory deliveries are counted automatically. Use Account to set the total for a material or record an unknown type. Completed groups collapse and can be reopened for corrections.
